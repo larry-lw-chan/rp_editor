@@ -45,6 +45,10 @@ cargo run -p rp-edit-cli -- probe       # headless diagnostics
 cargo run -p rp-edit-cli -- --help
 ```
 
+CI builds release binaries for Linux, macOS and Windows and uploads one artifact
+per OS from the `CI` workflow. Each artifact contains `Digitech_Editor`,
+`rp-edit-cli`, `README.md`, `COPYING` and `AUTHORS`.
+
 On Linux the GUI sets `DISABLE_LSFGVK=1` for its own process before creating the
 wgpu/Vulkan instance. Some `lsfg-vk` builds fail to export the loader entry point
 and print `Failed to find 'vkGetInstanceProcAddr'`; the variable makes the loader

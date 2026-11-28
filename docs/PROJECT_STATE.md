@@ -106,7 +106,8 @@ cargo run -p rp-edit-cli -- set-param AMP_GAIN 8 40
 - Cargo workspace: `rp-edit-proto`, `rp-edit-model`, `rp-edit-midi`, `rp-edit-app`,
   `rp-edit-cli`; edition 2021; core crates MSRV 1.75; GUI MSRV 1.95 (eframe/egui 0.37).
 - `.github/workflows/ci.yml`: ubuntu/macos/windows matrix, ALSA/X11/Wayland deps,
-  `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, build.
+  `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, release builds of both
+  binaries, and per-OS artifact uploads (`Digitech_Editor`, `rp-edit-cli`, docs).
 - `.travis.yml` removed; the original C app's Makefile is unchanged.
 
 ## 3. Verification status
@@ -188,8 +189,8 @@ docs/                   project documentation (this set)
    selectable in the app.
 6. Preset XML fixtures are schema-derived; no real X-Edit/pedal captures committed.
 7. No raw SysEx capture tool for regression fixtures (`monitor` decodes events only).
-8. No packaging/installers/release builds; no `.desktop`/icon installation for the
-   Rust app.
+8. No installers or `.desktop`/icon installation for the Rust app; CI produces
+   raw release binaries/artifacts, not packaged installers.
 9. Block selection is session-only.
 10. Data and IDs still depend on the archived C headers under `reference/` while the
     extraction pipeline remains in place.

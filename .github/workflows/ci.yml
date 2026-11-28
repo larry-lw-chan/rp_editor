@@ -3,22 +3,29 @@ name: CI
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 env:
   CARGO_TERM_COLOR: always
   RUST_BACKTRACE: 1
 
 jobs:
-  test:
-    name: ${{ matrix.os }}
+  build:
+    name: ${{ matrix.artifact }}
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os:
-          - ubuntu-latest
-          - macos-latest
-          - windows-latest
+        include:
+          - os: ubuntu-latest
+            artifact: digitech-editor-linux-x86_64
+          - os: windows-latest
+            artifact: digitech-editor-windows-x86_64
+          - os: macos-latest
+            artifact: digitech-editor-macos
 
     steps:
       - name: Check out the repository
@@ -54,5 +61,26 @@ jobs:
       - name: Run tests
         run: cargo test --workspace --locked
 
-      - name: Build the workspace
-        run: cargo build --workspace --locked
+      - name: Build release binaries
+        run: cargo build --release --workspace --locked
+
+      - name: Package binaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          for binary in Digitech_Editor rp-edit-cli; do
+            if [ -f "target/release/${binary}.exe" ]; then
+              cp "target/release/${binary}.exe" dist/
+            else
+              cp "target/release/${binary}" dist/
+            fi
+          done
+          cp README.md COPYING AUTHORS dist/
+
+      - name: Upload binaries
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: dist/
+          if-no-files-found: error

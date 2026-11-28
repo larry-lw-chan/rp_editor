@@ -94,8 +94,10 @@ python3 tools/extract_legacy_tables.py  # reference/effects.c -> data/*.toml
 
 The repository ships a GitHub Actions workflow at
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) that mirrors the local
-commands. It has not necessarily been exercised on GitHub; always run the local
-checks before declaring a change done.
+commands, builds release binaries on Linux/macOS/Windows, and uploads one
+artifact per OS (`Digitech_Editor` + `rp-edit-cli`). It has not necessarily been
+exercised on GitHub; always run the local checks before declaring a change
+done.
 
 ## 4. Crate boundaries and invariants
 

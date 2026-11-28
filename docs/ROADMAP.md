@@ -74,7 +74,7 @@ fixing so regressions can be replayed.
 
 ## Phase 6 — Packaging / release
 
-- [ ] Release builds for Linux/macOS/Windows (`cargo-dist` or CI artifacts).
+- [x] Release builds for Linux/macOS/Windows (CI build matrix and artifacts).
 - [ ] App icon, `.desktop` file, install locations for the Rust binary.
 - [ ] Versioning and release notes; CI badge in README.
 - [ ] Smoke-test packaged apps on clean machines.

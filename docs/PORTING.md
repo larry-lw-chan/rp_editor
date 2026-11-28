@@ -127,8 +127,9 @@ presets, and the menus handle store/load/save. Full interaction details are in
   or written; the RP family is the v1 target and GNX layouts are not selectable.
 - Expression-pedal assignment and Min/Max exist; LFO Min/Max and V-switch UI do not.
 - No raw SysEx capture tool for fixtures (`monitor` prints decoded events only).
-- No packaging (installers, `.desktop`/icon installation) or release builds
-  yet; `cargo build --release -p rp-edit-app` produces the binary.
+- No installers (`.desktop`/icon installation) yet; CI produces raw release
+  binaries/artifacts, and `cargo build --release -p rp-edit-app` produces the
+  binary, but no packaged installers.
 - IDs still depend on the C headers; the selected chain block is session-only and
   the signal-path stage table lives in the app rather than the device data.
 - CI has not yet run on GitHub.

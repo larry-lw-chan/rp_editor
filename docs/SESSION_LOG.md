@@ -248,6 +248,18 @@ was reached and which feedback shaped it.
   stale working-tree section.
 - Removed the resolved “known inconsistencies” section from `AGENTS.md`.
 
+## 2026-11-27 — CI release build matrix and artifacts
+
+- Reworked `.github/workflows/ci.yml` into a single Linux/macOS/Windows matrix
+  job that runs the checks, builds `--release`, packages both binaries with the
+  project docs, and uploads a per-OS artifact via `actions/upload-artifact@v4`.
+- Added `workflow_dispatch` so the binaries can be rebuilt manually.
+- Artifacts: `digitech-editor-linux-x86_64`, `digitech-editor-windows-x86_64`
+  and `digitech-editor-macos`, each containing `Digitech_Editor`, `rp-edit-cli`,
+  `README.md`, `COPYING` and `AUTHORS`.
+- Marked the roadmap release-build item done and updated the CI notes in
+  README/PROJECT_STATE/TESTING/AGENTS.
+
 ## Verification at end of log
 
 ```sh

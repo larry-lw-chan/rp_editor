@@ -106,7 +106,9 @@ captures committed as fixtures.
 ## CI
 
 `.github/workflows/ci.yml` runs on ubuntu/macos/windows: ALSA/X11/Wayland/GL
-packages on Linux, `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, build.
+packages on Linux, `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, then a
+release build of both binaries. Each OS uploads a `digitech-editor-*` artifact
+containing `Digitech_Editor`, `rp-edit-cli`, `README.md`, `COPYING` and `AUTHORS`.
 It mirrors the local commands above but has not run on GitHub yet.
 
 ## Troubleshooting
