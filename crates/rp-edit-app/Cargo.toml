@@ -19,3 +19,7 @@ env_logger.workspace = true
 log.workspace = true
 eframe = "0.37"
 rfd = "0.15"
+
+[target.'cfg(windows)'.dependencies]
+# Keep wgpu-hal and gpu-allocator on the same Windows SDK crate version.
+windows = { version = "0.62", default-features = false }

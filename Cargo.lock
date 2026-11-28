@@ -1571,7 +1571,7 @@ dependencies = [
  "log",
  "presser",
  "thiserror 2.0.21",
- "windows 0.56.0",
+ "windows 0.62.2",
 ]
 
 [[package]]
@@ -3080,6 +3080,7 @@ dependencies = [
  "rp-edit-midi",
  "rp-edit-model",
  "rp-edit-proto",
+ "windows 0.62.2",
 ]
 
 [[package]]
