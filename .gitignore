@@ -10,3 +10,5 @@ core
 /target
 **/*.rs.bk
 __pycache__/
+.deepzora/
+
