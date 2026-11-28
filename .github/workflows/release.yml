@@ -1,0 +1,334 @@
+name: Release
+
+# Tag-driven release pipeline.
+#
+#   1. bump `[workspace.package] version` in Cargo.toml
+#   2. run `cargo build` (or `cargo update --workspace`) so Cargo.lock follows
+#   3. commit + push, then `git tag v0.2.0 && git push origin v0.2.0`
+#
+# The tag must match the workspace version, otherwise the `version` job fails
+# before anything is built. Pushing a `v*` tag builds Linux/macOS/Windows
+# release binaries, packages one archive per platform, and publishes them (plus
+# a SHA256SUMS.txt) as assets on a GitHub Release for that tag.
+#
+# `push: branches` in ci.yml deliberately excludes tags, so a tag push runs this
+# workflow only. Use `workflow_dispatch` to re-publish an existing tag.
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to build and (re)publish, e.g. v0.1.0"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  RUST_BACKTRACE: 1
+
+concurrency:
+  group: release-${{ github.event.inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  version:
+    name: Verify tag and version
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.resolve.outputs.tag }}
+      version: ${{ steps.resolve.outputs.version }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+          fetch-depth: 0
+
+      - name: Match the tag against the workspace version
+        id: resolve
+        env:
+          TAG: ${{ github.event.inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          crate_version="$(awk '/^\[workspace\.package\]/{f=1}
+            f && /^version *=/{line=$0; gsub(/[",]/,"",line); sub(/^version *= */,"",line); print line; exit}' Cargo.toml)"
+          lock_version="$(awk '/^name = "rp-edit-app"$/{f=1; next}
+            f && /^version *=/{line=$0; gsub(/[",]/,"",line); sub(/^version *= */,"",line); print line; exit}' Cargo.lock)"
+
+          if [ -z "$crate_version" ]; then
+            echo "::error file=Cargo.toml::could not read [workspace.package] version"
+            exit 1
+          fi
+          if [ -z "$lock_version" ]; then
+            echo "::error file=Cargo.lock::could not read the rp-edit-app version from Cargo.lock"
+            exit 1
+          fi
+          if [ "$lock_version" != "$crate_version" ]; then
+            echo "::error file=Cargo.lock::Cargo.lock records rp-edit-app $lock_version but Cargo.toml says $crate_version."
+            echo "Run 'cargo build' (or 'cargo update --workspace'), then commit the updated Cargo.lock."
+            exit 1
+          fi
+
+          tag_version="${TAG#v}"
+          if [ "$tag_version" != "$crate_version" ]; then
+            echo "::error::tag '$TAG' does not match the workspace version '$crate_version'."
+            echo "Bump [workspace.package] version in Cargo.toml to '$tag_version', run 'cargo build' so Cargo.lock follows, commit, push, then re-tag."
+            exit 1
+          fi
+
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$crate_version" >> "$GITHUB_OUTPUT"
+          echo "Releasing $TAG (workspace version $crate_version)"
+
+  checks:
+    name: Checks
+    # Runs after the tag guard so a mismatched tag fails in seconds instead of
+    # after a full check pass.
+    needs: [version]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+
+      - name: Install Linux build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential pkg-config \
+            libasound2-dev \
+            libx11-dev libxkbcommon-dev libxkbcommon-x11-dev \
+            libwayland-dev libgl1-mesa-dev \
+            libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev \
+            libxrandr-dev libxi-dev libxcursor-dev
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Check generated IDs
+        run: python3 tools/gen_ids.py --check
+
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
+      - name: Run clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Run tests
+        run: cargo test --workspace --locked
+
+  build:
+    name: Build ${{ matrix.platform }}
+    needs: [version, checks]
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Ubuntu 22.04 keeps the glibc requirement at 2.35 so the binary also
+          # runs on older LTS desktops; ubuntu-latest would need glibc 2.39.
+          - os: ubuntu-22.04
+            platform: linux-x86_64
+            ext: tar.gz
+          # macos-latest is arm64; both Apple targets are built and lipo-merged
+          # into one universal binary.
+          - os: macos-latest
+            platform: macos-universal
+            ext: tar.gz
+          - os: windows-latest
+            platform: windows-x86_64
+            ext: zip
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
+      PLATFORM: ${{ matrix.platform }}
+      ARCHIVE_EXT: ${{ matrix.ext }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+
+      - name: Install Linux build dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential pkg-config \
+            libasound2-dev \
+            libx11-dev libxkbcommon-dev libxkbcommon-x11-dev \
+            libwayland-dev libgl1-mesa-dev \
+            libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev \
+            libxrandr-dev libxi-dev libxcursor-dev
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Rust targets for the universal macOS build
+        if: runner.os == 'macOS'
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Build release binaries
+        if: runner.os != 'macOS'
+        run: cargo build --release --locked --workspace
+
+      - name: Build universal release binaries
+        if: runner.os == 'macOS'
+        run: |
+          set -euo pipefail
+          for target in aarch64-apple-darwin x86_64-apple-darwin; do
+            cargo build --release --locked --workspace --target "$target"
+          done
+          mkdir -p universal
+          for binary in Digitech_Editor rp-edit-cli; do
+            lipo -create \
+              "target/aarch64-apple-darwin/release/$binary" \
+              "target/x86_64-apple-darwin/release/$binary" \
+              -output "universal/$binary"
+            lipo -info "universal/$binary"
+          done
+
+      - name: Package archive
+        if: runner.os != 'Windows'
+        run: |
+          set -euo pipefail
+          staging="dist/digitech-editor-${VERSION}"
+          mkdir -p "$staging"
+          if [ "$RUNNER_OS" = "macOS" ]; then
+            cp universal/Digitech_Editor universal/rp-edit-cli "$staging/"
+          else
+            cp target/release/Digitech_Editor target/release/rp-edit-cli "$staging/"
+          fi
+          cp README.md COPYING AUTHORS "$staging/"
+          archive="digitech-editor-${VERSION}-${PLATFORM}.${ARCHIVE_EXT}"
+          # The archive path is resolved from the workspace root because -C comes
+          # after -f; GNU tar and BSD tar (macOS) agree on that ordering.
+          tar -czf "$archive" -C dist "digitech-editor-${VERSION}"
+          ls -l "$archive"
+
+      - name: Package archive
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $staging = "dist/digitech-editor-$env:VERSION"
+          New-Item -ItemType Directory -Force -Path $staging | Out-Null
+          Copy-Item target/release/Digitech_Editor.exe $staging
+          Copy-Item target/release/rp-edit-cli.exe $staging
+          Copy-Item README.md,COPYING,AUTHORS $staging
+          $archive = "digitech-editor-$env:VERSION-$env:PLATFORM.$env:ARCHIVE_EXT"
+          Compress-Archive -Path $staging -DestinationPath $archive -Force
+          Get-Item $archive | Format-List Name,Length
+
+      - name: Upload the release archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.platform }}
+          path: |
+            *.tar.gz
+            *.zip
+          if-no-files-found: error
+
+  publish:
+    name: Publish GitHub Release
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.version.outputs.tag }}
+          fetch-depth: 0
+
+      - name: Download the release archives
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Generate checksums
+        working-directory: dist
+        run: |
+          set -euo pipefail
+          sha256sum ./*.tar.gz ./*.zip > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Create or update the GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ needs.version.outputs.tag }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          prev_tag="$(git describe --tags --abbrev=0 "${TAG}^" 2>/dev/null || true)"
+
+          {
+            echo "Automatic build of tag \`${TAG}\` (workspace version \`${VERSION}\`)."
+            echo
+            echo "Each archive holds \`Digitech_Editor\`, \`rp-edit-cli\`, \`README.md\`,"
+            echo "\`COPYING\` and \`AUTHORS\`. Verify downloads against \`SHA256SUMS.txt\`."
+            echo
+            echo "| Platform | Archive |"
+            echo "| --- | --- |"
+            echo "| Linux x86_64 | \`digitech-editor-${VERSION}-linux-x86_64.tar.gz\` |"
+            echo "| macOS (Intel + Apple Silicon) | \`digitech-editor-${VERSION}-macos-universal.tar.gz\` |"
+            echo "| Windows x86_64 | \`digitech-editor-${VERSION}-windows-x86_64.zip\` |"
+            echo
+            echo "### Running the binaries"
+            echo
+            echo "- **Linux:** built on Ubuntu 22.04, so it needs glibc 2.35 or newer and"
+            echo "  the usual GUI/MIDI libraries:"
+            echo "  \`sudo apt install libasound2 libx11-6 libxkbcommon0 libwayland-client0 libgl1\`."
+            echo "  Run \`./Digitech_Editor --offline\` first to check the GUI starts without a pedal."
+            echo "- **macOS:** universal binary, not notarised. If Gatekeeper blocks it, run"
+            echo "  \`xattr -dr com.apple.quarantine Digitech_Editor\` (same for \`rp-edit-cli\`)."
+            echo "- **Windows:** unsigned, so SmartScreen may warn — choose *More info → Run anyway*."
+            echo
+            echo "The binaries are built and unit/data/mock-tested in CI, but **no physical"
+            echo "DigiTech pedal has been verified** with them. See \`docs/TESTING.md\` for the"
+            echo "hardware checklist."
+            echo
+            if [ -n "$prev_tag" ]; then
+              echo "### Changes since ${prev_tag}"
+              echo
+              git log --no-merges --pretty='- %s (%h)' "${prev_tag}..${TAG}"
+            else
+              echo "### Commits"
+              echo
+              # --max-count instead of `| head` so pipefail cannot trip on SIGPIPE.
+              git log --no-merges --max-count=40 --pretty='- %s (%h)' "${TAG}"
+            fi
+          } > RELEASE_NOTES.md
+
+          case "$VERSION" in
+            *-*) prerelease=(--prerelease) ;;
+            *) prerelease=() ;;
+          esac
+
+          files=(dist/*.tar.gz dist/*.zip dist/SHA256SUMS.txt)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG exists; replacing its assets and notes."
+            gh release upload "$TAG" "${files[@]}" --clobber
+            gh release edit "$TAG" \
+              --title "Digitech_Editor ${VERSION}" \
+              --notes-file RELEASE_NOTES.md \
+              "${prerelease[@]}"
+          else
+            gh release create "$TAG" "${files[@]}" \
+              --verify-tag \
+              --title "Digitech_Editor ${VERSION}" \
+              --notes-file RELEASE_NOTES.md \
+              "${prerelease[@]}"
+          fi

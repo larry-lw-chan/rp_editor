@@ -108,6 +108,13 @@ cargo run -p rp-edit-cli -- set-param AMP_GAIN 8 40
 - `.github/workflows/ci.yml`: ubuntu/macos/windows matrix, ALSA/X11/Wayland deps,
   `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, release builds of both
   binaries, and per-OS artifact uploads (`Digitech_Editor`, `rp-edit-cli`, docs).
+  Runs on branch pushes, pull requests and manual dispatch; `v*` tag pushes are
+  left to the release workflow.
+- `.github/workflows/release.yml`: tag-driven (`v*`) or manual; verifies the tag
+  against `[workspace.package] version` and `Cargo.lock`, reruns the checks,
+  builds Linux (ubuntu-22.04 x86_64), macOS (universal aarch64+x86_64 via lipo)
+  and Windows (x86_64) archives, and publishes them with `SHA256SUMS.txt` as
+  assets of the GitHub Release for that tag. No release has been produced yet.
 - `.travis.yml` removed; the original C app's Makefile is unchanged.
 
 ## 3. Verification status
@@ -189,8 +196,8 @@ docs/                   project documentation (this set)
    selectable in the app.
 6. Preset XML fixtures are schema-derived; no real X-Edit/pedal captures committed.
 7. No raw SysEx capture tool for regression fixtures (`monitor` decodes events only).
-8. No installers or `.desktop`/icon installation for the Rust app; CI produces
-   raw release binaries/artifacts, not packaged installers.
+8. No installers or `.desktop`/icon installation for the Rust app; releases ship
+   raw binaries inside `.tar.gz`/`.zip` archives, not packaged installers.
 9. Block selection is session-only.
 10. Data and IDs still depend on the archived C headers under `reference/` while the
     extraction pipeline remains in place.

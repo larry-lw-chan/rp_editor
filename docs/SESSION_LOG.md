@@ -260,6 +260,27 @@ was reached and which feedback shaped it.
 - Marked the roadmap release-build item done and updated the CI notes in
   README/PROJECT_STATE/TESTING/AGENTS.
 
+## 2026-11-28 — Tag-driven releases
+
+- Added `.github/workflows/release.yml`: pushing a `v*` tag builds release
+  binaries and publishes them as assets of the GitHub Release for that tag.
+  Jobs: `version` (tag/`Cargo.toml`/`Cargo.lock` guard), `checks`
+  (`gen_ids.py --check`, fmt, clippy, tests on Linux), `build`
+  (linux-x86_64 on ubuntu-22.04 for glibc 2.35, `macos-universal` via
+  `lipo`-merged aarch64+x86_64, windows-x86_64 zip) and `publish`
+  (`SHA256SUMS.txt` + `gh release create`, or asset/notes replacement when the
+  release already exists). `workflow_dispatch` re-publishes an existing tag.
+- Release archives are versioned and unpack into a single directory, e.g.
+  `digitech-editor-0.1.0-linux-x86_64.tar.gz` → `digitech-editor-0.1.0/`.
+- `ci.yml` now triggers on `branches: ["**"]` so a tag push runs the release
+  workflow only; branch/PR behavior is unchanged.
+- Release notes are generated from the tag range (`git log prev..tag`) and note
+  the glibc requirement, macOS Gatekeeper quarantine and unsigned Windows
+  binaries, plus that no physical pedal is verified.
+- Updated README (download section), PROJECT_STATE, TESTING, ROADMAP and
+  AGENTS.md. The workflow was validated with `actionlint` and by running the
+  packaging/version-guard shell snippets locally; it has not run on GitHub yet.
+
 ## Verification at end of log
 
 ```sh

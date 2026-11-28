@@ -105,11 +105,20 @@ captures committed as fixtures.
 
 ## CI
 
-`.github/workflows/ci.yml` runs on ubuntu/macos/windows: ALSA/X11/Wayland/GL
-packages on Linux, `gen_ids.py --check`, fmt, clippy `-D warnings`, tests, then a
-release build of both binaries. Each OS uploads a `digitech-editor-*` artifact
-containing `Digitech_Editor`, `rp-edit-cli`, `README.md`, `COPYING` and `AUTHORS`.
-It mirrors the local commands above but has not run on GitHub yet.
+`.github/workflows/ci.yml` runs on branch pushes, pull requests and manual
+dispatch for ubuntu/macos/windows: ALSA/X11/Wayland/GL packages on Linux,
+`gen_ids.py --check`, fmt, clippy `-D warnings`, tests, then a release build of
+both binaries. Each OS uploads a `digitech-editor-*` artifact containing
+`Digitech_Editor`, `rp-edit-cli`, `README.md`, `COPYING` and `AUTHORS`. It
+mirrors the local commands above but has not run on GitHub yet.
+
+`.github/workflows/release.yml` handles `v*` tag pushes (ci.yml deliberately
+ignores tags). It fails fast unless the tag equals `[workspace.package] version`
+and `Cargo.lock` agrees, reruns fmt/clippy/tests on Linux, then builds the
+release archives and publishes them plus `SHA256SUMS.txt` on the GitHub Release
+for the tag. The workflow only packages binaries; it still cannot exercise a
+real pedal, so a tag `vX.Y.Z` is **not** evidence of hardware support. Manual
+re-publication of an existing tag uses its `workflow_dispatch` input.
 
 ## Troubleshooting
 

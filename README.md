@@ -60,6 +60,25 @@ The workspace crates are `rp-edit-proto` (SysEx framing, packing and messages),
 (transports and device service), `rp-edit-app` (egui GUI) and `rp-edit-cli`
 (headless tools).
 
+## Downloading a release
+
+Pushing a version tag (`git tag v0.2.0 && git push origin v0.2.0`) makes the
+`Release` workflow build and publish the binaries for download from that tag's
+GitHub Release:
+
+| Platform | Archive |
+| --- | --- |
+| Linux x86_64 | `digitech-editor-<version>-linux-x86_64.tar.gz` |
+| macOS (Intel + Apple Silicon) | `digitech-editor-<version>-macos-universal.tar.gz` |
+| Windows x86_64 | `digitech-editor-<version>-windows-x86_64.zip` |
+
+Every archive contains `Digitech_Editor`, `rp-edit-cli`, `README.md`, `COPYING`
+and `AUTHORS`; checksums are published alongside them as `SHA256SUMS.txt`. The
+tag must match `[workspace.package] version` in `Cargo.toml`, otherwise the
+release fails before anything is built — bump the version, run `cargo build` so
+`Cargo.lock` follows, commit, then tag. Re-publishing an existing tag is
+possible from the `Release` workflow's `workflow_dispatch` input.
+
 ## Interface
 
 The signal chain is laid out in a signal block style: a single horizontal row of

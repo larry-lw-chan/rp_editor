@@ -75,8 +75,10 @@ fixing so regressions can be replayed.
 ## Phase 6 — Packaging / release
 
 - [x] Release builds for Linux/macOS/Windows (CI build matrix and artifacts).
+- [x] Tag-driven releases: `v*` tag → GitHub Release with per-OS archives and
+      `SHA256SUMS.txt` (`release.yml`), tag/version guard included.
 - [ ] App icon, `.desktop` file, install locations for the Rust binary.
-- [ ] Versioning and release notes; CI badge in README.
+- [ ] Release notes curation and a CI badge in README.
 - [ ] Smoke-test packaged apps on clean machines.
 
 ## Phase 7 — Cleanup

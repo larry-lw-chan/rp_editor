@@ -262,3 +262,21 @@ manifest declares that variable as its `disable_environment` switch.
 processes can keep using lsfg-vk; `DISABLE_LSFGVK=0` opts back in. This is a
 workaround for a third-party package and should be removed once that layer ships
 a loader-compatible build.
+
+## D27 — Tag-driven releases with a tag/version guard
+**Context:** CI proved the build on three platforms and uploaded per-OS
+artifacts, but artifacts expire and require a GitHub account to download, so
+there was no stable place for users to get binaries.
+**Decision:** A separate `release.yml` runs on `v*` tags and publishes
+versioned archives (`digitech-editor-<version>-<platform>.tar.gz|zip`) plus
+`SHA256SUMS.txt` on the GitHub Release for the tag. The tag must equal
+`[workspace.package] version`, and `Cargo.lock` must agree, or the workflow
+fails before building. macOS ships one `lipo`-merged universal binary; Linux
+builds on `ubuntu-22.04` to keep the glibc floor at 2.35; `ci.yml` ignores tags
+(`branches: ["**"]`) so a tag only triggers the release path.
+**Consequences:** A release cannot be mislabelled or produced from a commit
+whose binaries were never checked — the cost is that a forgotten version bump
+rejects the tag instead of publishing, and it must be re-pushed after the fix.
+Cross-compiling the Intel half of the macOS binary roughly doubles that job.
+`ubuntu-22.04` is used deliberately: moving to `ubuntu-latest` raises the glibc
+requirement and drops older LTS desktops.

@@ -92,12 +92,21 @@ python3 tools/gen_ids.py --check      # verify ids.rs is current
 python3 tools/extract_legacy_tables.py  # reference/effects.c -> data/*.toml
 ```
 
-The repository ships a GitHub Actions workflow at
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) that mirrors the local
-commands, builds release binaries on Linux/macOS/Windows, and uploads one
-artifact per OS (`Digitech_Editor` + `rp-edit-cli`). It has not necessarily been
-exercised on GitHub; always run the local checks before declaring a change
-done.
+The repository ships two GitHub Actions workflows:
+
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml) — branch pushes, pull
+  requests and manual dispatch. Mirrors the local commands, builds release
+  binaries on Linux/macOS/Windows, and uploads one artifact per OS
+  (`Digitech_Editor` + `rp-edit-cli`).
+- [`.github/workflows/release.yml`](.github/workflows/release.yml) — `v*` tag
+  pushes and manual dispatch. Fails unless the tag matches
+  `[workspace.package] version` and `Cargo.lock`, reruns the checks, then
+  publishes versioned per-OS archives plus `SHA256SUMS.txt` on the GitHub
+  Release for the tag. Never tag before bumping the version and refreshing
+  `Cargo.lock` (`cargo build`).
+
+Neither has necessarily been exercised on GitHub; always run the local checks
+before declaring a change done.
 
 ## 4. Crate boundaries and invariants
 

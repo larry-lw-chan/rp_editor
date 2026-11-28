@@ -1,7 +1,10 @@
 name: CI
 
 on:
+  # Branch pushes only: a `v*` tag push is handled by release.yml, which runs
+  # these same checks and then publishes a GitHub Release.
   push:
+    branches: ["**"]
   pull_request:
   workflow_dispatch:
 
