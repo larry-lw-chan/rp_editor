@@ -1,0 +1,21 @@
+[package]
+name = "rp-edit-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "egui editor for DigiTech RP guitar processors"
+
+[[bin]]
+name = "Digitech_Editor"
+path = "src/main.rs"
+
+[dependencies]
+rp-edit-model.workspace = true
+rp-edit-midi.workspace = true
+rp-edit-proto.workspace = true
+anyhow.workspace = true
+env_logger.workspace = true
+log.workspace = true
+eframe = "0.37"
+rfd = "0.15"

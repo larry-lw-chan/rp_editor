@@ -1,0 +1,19 @@
+[package]
+name = "rp-edit-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Headless DigiTech RP diagnostic and preset tool"
+
+[[bin]]
+name = "rp-edit-cli"
+path = "src/main.rs"
+
+[dependencies]
+rp-edit-model.workspace = true
+rp-edit-midi.workspace = true
+rp-edit-proto.workspace = true
+anyhow.workspace = true
+env_logger.workspace = true
+log.workspace = true

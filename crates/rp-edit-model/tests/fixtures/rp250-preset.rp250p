@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RP250Preset SchemaVersion="1.2" xmlns="http://www.digitech.com/xml/preset">
+  <Name>Test Preset</Name>
+  <Params>
+    <Param>
+      <ID>2497</ID>
+      <Position>8</Position>
+      <Value>50</Value>
+      <Name>Amp A Gain</Name>
+      <Text>50</Text>
+    </Param>
+    <Param>
+      <ID>265</ID>
+      <Position>8</Position>
+      <Value>1</Value>
+      <Name>Amp A Enable</Name>
+      <Text>On</Text>
+    </Param>
+    <Param>
+      <ID>2626</ID>
+      <Position>18</Position>
+      <Value>80</Value>
+      <Name>Preset Level</Name>
+      <Text>80</Text>
+    </Param>
+  </Params>
+</RP250Preset>

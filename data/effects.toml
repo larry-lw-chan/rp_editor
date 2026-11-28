@@ -1,0 +1,1799 @@
+# Effect groups, slots, lists, pages, devices and banks
+
+[groups.gnx3k_wah_group]
+entries = [
+  { type = "GNX3K_WAH_TYPE_CRY", label = "Cry", settings = "gnx3k_wah_settings" },
+  { type = "GNX3K_WAH_TYPE_BOUTIQUE", label = "Boutique", settings = "gnx3k_wah_settings" },
+  { type = "GNX3K_WAH_TYPE_FULLRANGE", label = "Full-Range", settings = "gnx3k_wah_settings" },
+]
+
+[groups.wah_group]
+entries = [
+  { type = "WAH_TYPE_CRY", label = "Cry Wah", settings = "wah_settings" },
+  { type = "WAH_TYPE_FULLRANGE", label = "Fullrange Wah", settings = "wah_settings" },
+  { type = "WAH_TYPE_CLYDE", label = "Clyde Wah", settings = "wah_settings" },
+]
+
+[groups.gnx3k_whammy_group]
+entries = [
+  { type = "GNX3K_WHAM_TYPE_WHAMMY", label = "Whammy", settings = "gnx3k_whammy_settings" },
+  { type = "GNX3K_WHAM_TYPE_IPS", label = "IPS", settings = "gnx3k_ips_settings" },
+  { type = "GNX3K_WHAM_TYPE_DETUNE", label = "Detune", settings = "gnx3k_detune_settings" },
+  { type = "GNX3K_WHAM_TYPE_PITCH", label = "Pitch Shift", settings = "gnx3k_pitch_settings" },
+  { type = "GNX3K_WHAM_TYPE_TALK1", label = "Talker 1", settings = "gnx3k_talk_settings" },
+  { type = "GNX3K_WHAM_TYPE_TALK2", label = "Talker 2", settings = "gnx3k_talk_settings" },
+  { type = "GNX3K_WHAM_TYPE_TALK3", label = "Talker 3", settings = "gnx3k_talk_settings" },
+  { type = "GNX3K_WHAM_TYPE_TALK4", label = "Talker 4", settings = "gnx3k_talk_settings" },
+  { type = "GNX3K_WHAM_TYPE_TALK5", label = "Talker 5", settings = "gnx3k_talk_settings" },
+]
+
+[groups.gnx3k_amp_channel_group]
+entries = [
+  { type = -1, settings = "gnx3k_amp_channel_settings" },
+]
+
+[groups.global_group]
+entries = [
+  { type = -1, settings = "global_settings" },
+]
+
+[groups.misc_group]
+entries = [
+  { type = -1, settings = "misc_settings" },
+]
+
+[groups.pre_fx_group]
+entries = [
+  { type = -1, settings = "pre_fx_settings" },
+]
+
+[groups.post_fx_group]
+entries = [
+  { type = -1, settings = "post_fx_settings" },
+]
+
+[groups.gnx3k_preset_group]
+entries = [
+  { type = -1, settings = "gnx3k_preset_settings" },
+]
+
+[groups.gnx_comp_group]
+entries = [
+  { type = -1, settings = "gnx_comp_settings" },
+]
+
+[groups.rp250_comp_group]
+entries = [
+  { type = "COMP_TYPE_DIGI", label = "Digital compressor", settings = "comp_digi_settings" },
+  { type = "COMP_TYPE_CS", label = "CS compressor", settings = "comp_cs_settings" },
+]
+
+[groups.rp355_comp_group]
+entries = [
+  { type = "COMP_TYPE_DIGI", label = "Digital compressor", settings = "comp_digi_settings" },
+  { type = "COMP_TYPE_CS", label = "CS compressor", settings = "comp_cs_settings" },
+  { type = "COMP_TYPE_DYNA", label = "Dyna comp", settings = "comp_dyna_settings" },
+]
+
+[groups.rp500_comp_group]
+entries = [
+  { type = "COMP_TYPE_DIGI", label = "Digital compressor", settings = "comp_digi_settings" },
+  { type = "COMP_TYPE_CS", label = "CS compressor", settings = "comp_cs_settings" },
+  { type = "COMP_TYPE_DYNA", label = "Dyna comp", settings = "comp_dyna_settings" },
+]
+
+[groups.rp150_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+]
+
+[groups.rp155_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_808", label = "808", settings = "dist_808_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+]
+
+[groups.rp250_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_808", label = "808", settings = "dist_808_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "GuyOD", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_MX", label = "MX", settings = "dist_mx_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_DEATH", label = "Death", settings = "dist_death_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+]
+
+[groups.rp355_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_808", label = "808", settings = "dist_808_settings" },
+  { type = "DIST_TYPE_SPARKDRIVE", label = "Sparkdrive", settings = "dist_sparkdrive_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "OD Overdrive", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_REDLINE", label = "Redline", settings = "dist_redline_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_MX", label = "MX", settings = "dist_mx_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_DEATH", label = "Death", settings = "dist_death_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_8TAVIA", label = "8tavia", settings = "dist_8tavia_settings" },
+  { type = "DIST_TYPE_FUZZLATOR", label = "Fuzzlator", settings = "dist_fuzzlator_settings" },
+  { type = "DIST_TYPE_CLASSIC_FUZZ", label = "Classic Fuzz", settings = "dist_classic_fuzz_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+]
+
+[groups.rp500_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_808", label = "808", settings = "dist_808_settings" },
+  { type = "DIST_TYPE_SPARKDRIVE", label = "Sparkdrive", settings = "dist_sparkdrive_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "OD Overdrive", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_REDLINE", label = "Redline", settings = "dist_redline_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_MX", label = "MX", settings = "dist_mx_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_DEATH", label = "Death", settings = "dist_death_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_8TAVIA", label = "8tavia", settings = "dist_8tavia_settings" },
+  { type = "DIST_TYPE_FUZZLATOR", label = "Fuzzlator", settings = "dist_fuzzlator_settings" },
+  { type = "DIST_TYPE_CLASSIC_FUZZ", label = "Classic Fuzz", settings = "dist_classic_fuzz_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+]
+
+[groups.rp1000_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_808", label = "808", settings = "dist_808_settings" },
+  { type = "DIST_TYPE_TS_MOD", label = "TS Mod", settings = "dist_ts_mod_settings" },
+  { type = "DIST_TYPE_SD_ODRV", label = "SD Overdrive", settings = "dist_sd_odrv_settings" },
+  { type = "DIST_TYPE_OD_ODRV", label = "OD Overdrive", settings = "dist_od_odrv_settings" },
+  { type = "DIST_TYPE_SPARKDRIVE", label = "Sparkdrive", settings = "dist_sparkdrive_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "Guy Overdrive", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_REDLINE", label = "Redline", settings = "dist_redline_settings" },
+  { type = "DIST_TYPE_AMPDRIVR", label = "Amp Driver", settings = "dist_ampdrivr_settings" },
+  { type = "DIST_TYPE_OC_DRIVE", label = "OC Drive", settings = "dist_oc_drive_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_MX", label = "MX Dist", settings = "dist_mx_settings" },
+  { type = "DIST_TYPE_DS", label = "DS Dist", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_DEATH", label = "Death", settings = "dist_death_settings" },
+  { type = "DIST_TYPE_GONK", label = "Gonk", settings = "dist_gonk_settings" },
+  { type = "DIST_TYPE_8TAVIA", label = "8tavia", settings = "dist_8tavia_settings" },
+  { type = "DIST_TYPE_FUZZLATOR", label = "Fuzzlator", settings = "dist_fuzzlator_settings" },
+  { type = "DIST_TYPE_CLASSIC_FUZZ", label = "Classic Fuzz", settings = "dist_classic_fuzz_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_MP", label = "Big Pi", settings = "dist_mp_settings" },
+]
+
+[groups.gnx4_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_DS", label = "DS Dist", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "Guy OD", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_SPARKDRIVE", label = "Sparkdrive", settings = "dist_sparkdrive_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+]
+
+[groups.gnx3k_dist_group]
+entries = [
+  { type = "DIST_TYPE_SCREAMER", label = "Screamer", settings = "dist_screamer_settings" },
+  { type = "DIST_TYPE_RODENT", label = "Rodent", settings = "dist_rodent_settings" },
+  { type = "DIST_TYPE_DS", label = "DS", settings = "dist_ds_settings" },
+  { type = "DIST_TYPE_DOD250", label = "DOD250", settings = "dist_dod250_settings" },
+  { type = "DIST_TYPE_MP", label = "Big MP", settings = "dist_mp_settings" },
+  { type = "DIST_TYPE_GUYOD", label = "Guy OD", settings = "dist_guyod_settings" },
+  { type = "DIST_TYPE_SPARKDRIVE", label = "Sparkdrive", settings = "dist_sparkdrive_settings" },
+  { type = "DIST_TYPE_GRUNGE", label = "Grunge", settings = "dist_grunge_settings" },
+  { type = "DIST_TYPE_FUZZY", label = "Fuzzy", settings = "dist_fuzzy_settings" },
+  { type = "DIST_TYPE_ZONE", label = "Zone", settings = "dist_zone_settings" },
+  { type = "DIST_TYPE_8TAVIA", label = "8tavia", settings = "dist_8tavia_settings" },
+]
+
+[groups.gnx3k_noisegate_group]
+entries = [
+  { type = "NOISEGATE_GATE", label = "Silencer", settings = "noisegate_silencer_settings" },
+  { type = "NOISEGATE_SWELL", label = "Pluck", settings = "noisegate_pluck_settings" },
+]
+
+[groups.noisegate_group]
+entries = [
+  { type = "NOISEGATE_GATE", label = "Gate", settings = "noisegate_gate_settings" },
+  { type = "NOISEGATE_SWELL", label = "Swell", settings = "noisegate_swell_settings" },
+]
+
+[groups.gnx4_chorusfx_group]
+entries = [
+  { type = "GNX3K_MOD_TYPE_CHORUS", label = "Chorus", settings = "gnx3k_chorus_settings" },
+  { type = "GNX3K_MOD_TYPE_FLANGER", label = "Flanger", settings = "gnx3k_flanger_settings" },
+  { type = "GNX3K_MOD_TYPE_PHASER", label = "Phaser", settings = "gnx3k_phaser_settings" },
+  { type = "GNX3K_MOD_TYPE_TRIGFLANGER", label = "Triggered Flanger", settings = "gnx3k_trigflanger_settings" },
+  { type = "GNX3K_MOD_TYPE_TRIGPHASER", label = "Triggered Phaser", settings = "gnx3k_trigphaser_settings" },
+  { type = "GNX3K_MOD_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "GNX3K_MOD_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "GNX3K_MOD_TYPE_VIBRATO", label = "Vibrato", settings = "gnx3k_vibrato_settings" },
+  { type = "GNX3K_MOD_TYPE_ROTARY", label = "Rotary", settings = "gnx3k_rotary_settings" },
+  { type = "GNX3K_MOD_TYPE_AUTOYA", label = "Auto Ya", settings = "gnx3k_autoya_settings" },
+  { type = "GNX3K_MOD_TYPE_YAYA", label = "Ya Ya", settings = "gnx3k_yaya_settings" },
+  { type = "GNX3K_MOD_TYPE_SYNTHTALK", label = "Synthtalk", settings = "gnx3k_synthtalk_settings" },
+  { type = "GNX3K_MOD_TYPE_ENVELOPE", label = "Envelope", settings = "gnx3k_envelope_settings" },
+  { type = "GNX3K_MOD_TYPE_DETUNE", label = "Detune", settings = "gnx3k_mod_detune_settings" },
+  { type = "GNX3K_MOD_TYPE_PITCH", label = "Pitch", settings = "gnx3k_mod_pitch_settings" },
+]
+
+[groups.gnx3k_chorusfx_group]
+entries = [
+  { type = "GNX3K_MOD_TYPE_CHORUS", label = "Chorus", settings = "gnx3k_chorus_settings" },
+  { type = "GNX3K_MOD_TYPE_FLANGER", label = "Flanger", settings = "gnx3k_flanger_settings" },
+  { type = "GNX3K_MOD_TYPE_PHASER", label = "Phaser", settings = "gnx3k_phaser_settings" },
+  { type = "GNX3K_MOD_TYPE_TRIGFLANGER", label = "Triggered Flanger", settings = "gnx3k_trigflanger_settings" },
+  { type = "GNX3K_MOD_TYPE_TRIGPHASER", label = "Triggered Phaser", settings = "gnx3k_trigphaser_settings" },
+  { type = "GNX3K_MOD_TYPE_UNOVIBE", label = "Unovibe", settings = "gnx3k_unovibe_settings" },
+  { type = "GNX3K_MOD_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "GNX3K_MOD_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "GNX3K_MOD_TYPE_VIBRATO", label = "Vibrato", settings = "gnx3k_vibrato_settings" },
+  { type = "GNX3K_MOD_TYPE_ROTARY", label = "Rotary", settings = "gnx3k_rotary_settings" },
+  { type = "GNX3K_MOD_TYPE_AUTOYA", label = "Auto Ya", settings = "gnx3k_autoya_settings" },
+  { type = "GNX3K_MOD_TYPE_YAYA", label = "Ya Ya", settings = "gnx3k_yaya_settings" },
+  { type = "GNX3K_MOD_TYPE_SYNTHTALK", label = "Synthtalk", settings = "gnx3k_synthtalk_settings" },
+  { type = "GNX3K_MOD_TYPE_ENVELOPE", label = "Envelope", settings = "gnx3k_envelope_settings" },
+  { type = "GNX3K_MOD_TYPE_DETUNE", label = "Detune", settings = "gnx3k_mod_detune_settings" },
+  { type = "GNX3K_MOD_TYPE_PITCH", label = "Pitch", settings = "gnx3k_mod_pitch_settings" },
+]
+
+[groups.rp155_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR Flanger", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch Shift", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "Harmony Pitch", settings = "chorusfx_ips_settings" },
+]
+
+[groups.rp250_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR FLANGER", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_VIBROPAN", label = "Vibropan", settings = "chorusfx_vibropan_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_YAYA", label = "YaYa", settings = "chorusfx_yaya_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch Shift", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "IPS", settings = "chorusfx_ips_settings" },
+]
+
+[groups.rp255_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR FLANGER", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_VIBROPAN", label = "Vibropan", settings = "chorusfx_vibropan_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_YAYA", label = "YaYa", settings = "chorusfx_yaya_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch Shift", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "Harmony Pitch", settings = "chorusfx_ips_settings" },
+]
+
+[groups.rp355_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_TC", label = "TC Chorus", settings = "chorusfx_tc_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_FLANGER", label = "Triggered Flanger", settings = "chorusfx_trig_flanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR FLANGER", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_EH_FLANGER", label = "EH Flanger", settings = "chorusfx_eh_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_PHASER", label = "Triggered Phaser", settings = "chorusfx_trig_phaser_settings" },
+  { type = "CHORUS_TYPE_MX_PHASER", label = "MX Phaser", settings = "chorusfx_mx_phaser_settings" },
+  { type = "CHORUS_TYPE_EH_PHASER", label = "EH Phaser", settings = "chorusfx_eh_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_VIBROPAN", label = "Vibropan", settings = "chorusfx_vibropan_settings" },
+  { type = "CHORUS_TYPE_UNOVIBE", label = "Unovibe", settings = "chorusfx_unovibe_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_OPTO_TREMOLO", label = "Opto Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_BIAS_TREMOLO", label = "Bias Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_FX25", label = "FX25", settings = "chorusfx_fx25_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_YAYA", label = "YaYa", settings = "chorusfx_yaya_settings" },
+  { type = "CHORUS_TYPE_SYNTH_TALK", label = "Synth Talk", settings = "chorusfx_synth_talk_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch Shift", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "Harmony Pitch", settings = "chorusfx_ips_settings" },
+  { type = "CHORUS_TYPE_OCTAVER", label = "Octaver", settings = "chorusfx_octaver_settings" },
+]
+
+[groups.expression_pedal_assign_group]
+entries = [
+  { type = 0, label = "None" },
+]
+
+[groups.rp355_lfo2_group]
+entries = [
+  { type = 0, settings = "lfo2_settings" },
+  { type = 0, label = "None" },
+]
+
+[groups.rp355_lfo1_group]
+entries = [
+  { type = 0, settings = "lfo1_settings" },
+  { type = 0, label = "None" },
+]
+
+[groups.rp500_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_TC", label = "TC Chorus", settings = "chorusfx_tc_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_GLISTEN", label = "Glisten Chorus", settings = "chorusfx_glisten_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_FLANGER", label = "Triggered Flanger", settings = "chorusfx_trig_flanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR FLANGER", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_EH_FLANGER", label = "EH Flanger", settings = "chorusfx_eh_flanger_settings" },
+  { type = "CHORUS_TYPE_AD_FLANGER", label = "AD Flanger", settings = "chorusfx_ad_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_PHASER", label = "Triggered Phaser", settings = "chorusfx_trig_phaser_settings" },
+  { type = "CHORUS_TYPE_MX_PHASER", label = "MX Phaser", settings = "chorusfx_mx_phaser_settings" },
+  { type = "CHORUS_TYPE_EH_PHASER", label = "EH Phaser", settings = "chorusfx_eh_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_VIBROPAN", label = "Vibropan", settings = "chorusfx_vibropan_settings" },
+  { type = "CHORUS_TYPE_UNOVIBE", label = "Unovibe", settings = "chorusfx_unovibe_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_SCATTER_TREM", label = "ScatterTrem", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_OPTO_TREMOLO", label = "Opto Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_BIAS_TREMOLO", label = "Bias Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_FX25", label = "FX25", settings = "chorusfx_fx25_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_YAYA", label = "YaYa", settings = "chorusfx_yaya_settings" },
+  { type = "CHORUS_TYPE_SYNTH_TALK", label = "Synth Talk", settings = "chorusfx_synth_talk_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_SAMPLE_HOLD", label = "Sample/Hold", settings = "chorusfx_sample_hold_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "Harmony Pitch", settings = "chorusfx_ips_settings" },
+  { type = "CHORUS_TYPE_OCTAVER", label = "Octaver", settings = "chorusfx_octaver_settings" },
+]
+
+[groups.rp1000_chorusfx_group]
+entries = [
+  { type = "CHORUS_TYPE_CE", label = "CE Chorus", settings = "chorusfx_ce_settings" },
+  { type = "CHORUS_TYPE_TC", label = "TC Chorus", settings = "chorusfx_tc_settings" },
+  { type = "CHORUS_TYPE_DUAL", label = "Dual Chorus", settings = "chorusfx_dual_settings" },
+  { type = "CHORUS_TYPE_GLISTEN", label = "Glisten Chorus", settings = "chorusfx_glisten_settings" },
+  { type = "CHORUS_TYPE_MULTI", label = "Multi Chorus", settings = "chorusfx_multi_settings" },
+  { type = "CHORUS_TYPE_VOO_DOO", label = "Analog Chorus", settings = "chorusfx_voo_doo_settings" },
+  { type = "CHORUS_TYPE_CLONE", label = "Small Clone", settings = "chorusfx_clone_settings" },
+  { type = "CHORUS_TYPE_FLANGER", label = "Flanger", settings = "chorusfx_flanger_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_FLANGER", label = "Triggered Flanger", settings = "chorusfx_trig_flanger_settings" },
+  { type = "CHORUS_TYPE_FLTFLANGER", label = "Filter Flanger", settings = "chorusfx_fltflanger_settings" },
+  { type = "CHORUS_TYPE_MXR_FLANGER", label = "MXR FLANGER", settings = "chorusfx_mxr_flanger_settings" },
+  { type = "CHORUS_TYPE_EH_FLANGER", label = "EH Flanger", settings = "chorusfx_eh_flanger_settings" },
+  { type = "CHORUS_TYPE_AD_FLANGER", label = "AD Flanger", settings = "chorusfx_ad_flanger_settings" },
+  { type = "CHORUS_TYPE_PHASER", label = "Phaser", settings = "chorusfx_phaser_settings" },
+  { type = "CHORUS_TYPE_TRIGGERED_PHASER", label = "Triggered Phaser", settings = "chorusfx_trig_phaser_settings" },
+  { type = "CHORUS_TYPE_MX_PHASER", label = "MX Phaser", settings = "chorusfx_mx_phaser_settings" },
+  { type = "CHORUS_TYPE_EH_PHASER", label = "EH Phaser", settings = "chorusfx_eh_phaser_settings" },
+  { type = "CHORUS_TYPE_VIBRATO", label = "Vibrato", settings = "chorusfx_vibrato_settings" },
+  { type = "CHORUS_TYPE_ROTARY", label = "Rotary", settings = "chorusfx_rotary_settings" },
+  { type = "CHORUS_TYPE_VIBROPAN", label = "Vibropan", settings = "chorusfx_vibropan_settings" },
+  { type = "CHORUS_TYPE_UNOVIBE", label = "Unovibe", settings = "chorusfx_unovibe_settings" },
+  { type = "CHORUS_TYPE_TREMOLO", label = "Tremolo", settings = "chorusfx_tremolo_settings" },
+  { type = "CHORUS_TYPE_SCATTER_TREM", label = "ScatterTrem", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_OPTO_TREMOLO", label = "Opto Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_BIAS_TREMOLO", label = "Bias Tremolo", settings = "chorusfx_trem_settings" },
+  { type = "CHORUS_TYPE_PANNER", label = "Panner", settings = "chorusfx_panner_settings" },
+  { type = "CHORUS_TYPE_ENVELOPE", label = "Envelope", settings = "chorusfx_envelope_settings" },
+  { type = "CHORUS_TYPE_FX25", label = "FX25", settings = "chorusfx_fx25_settings" },
+  { type = "CHORUS_TYPE_AUTOYA", label = "AutoYa", settings = "chorusfx_autoya_settings" },
+  { type = "CHORUS_TYPE_YAYA", label = "YaYa", settings = "chorusfx_yaya_settings" },
+  { type = "CHORUS_TYPE_SYNTH_TALK", label = "Synth Talk", settings = "chorusfx_synth_talk_settings" },
+  { type = "CHORUS_TYPE_STEP_FILTER", label = "Step Filter", settings = "chorusfx_step_filter_settings" },
+  { type = "CHORUS_TYPE_SAMPLE_HOLD", label = "Sample/Hold", settings = "chorusfx_sample_hold_settings" },
+  { type = "CHORUS_TYPE_WHAMMY", label = "Whammy", settings = "chorusfx_whammy_settings" },
+  { type = "CHORUS_TYPE_PITCH_SHIFT", label = "Pitch", settings = "chorusfx_pitch_shift_settings" },
+  { type = "CHORUS_TYPE_DETUNE", label = "Detune", settings = "chorusfx_detune_settings" },
+  { type = "CHORUS_TYPE_IPS", label = "Harmony Pitch", settings = "chorusfx_ips_settings" },
+  { type = "CHORUS_TYPE_OCTAVER", label = "Octaver", settings = "chorusfx_octaver_settings" },
+]
+
+[groups.gnx3k_delay_group]
+entries = [
+  { type = "DELAY_GNX3K_TYPE_MONO", label = "Mono", settings = "gnx3k_delay_settings" },
+  { type = "DELAY_GNX3K_TYPE_PINGPONG", label = "Ping-Pong", settings = "gnx3k_delay_settings" },
+  { type = "DELAY_GNX3K_TYPE_ANALOG", label = "Analog", settings = "gnx3k_delay_settings" },
+  { type = "DELAY_GNX3K_TYPE_ANAPONG", label = "Analog-Pong", settings = "gnx3k_delay_settings" },
+  { type = "DELAY_GNX3K_TYPE_SPREAD", label = "Spread", settings = "gnx3k_delay_spread_settings" },
+]
+
+[groups.rp250_delay_group]
+entries = [
+  { type = "DELAY_TYPE_ANALOG", label = "Analog", settings = "delay_analog_settings" },
+  { type = "DELAY_TYPE_DIGITAL", label = "Digital", settings = "delay_digital_settings" },
+  { type = "DELAY_TYPE_MODULATED", label = "Modulated", settings = "delay_modulated_settings" },
+  { type = "DELAY_TYPE_PONG", label = "Pong", settings = "delay_pong_settings" },
+  { type = "DELAY_TYPE_TAPE", label = "Tape", settings = "delay_tape_settings" },
+]
+
+[groups.rp355_delay_group]
+entries = [
+  { type = "DELAY_TYPE_ANALOG", label = "Analog", settings = "delay_analog_settings" },
+  { type = "DELAY_TYPE_DM", label = "DM Delay", settings = "delay_dm_settings" },
+  { type = "DELAY_TYPE_DIGITAL", label = "Digital", settings = "delay_digital_settings" },
+  { type = "DELAY_TYPE_MODULATED", label = "Modulated", settings = "delay_modulated_settings" },
+  { type = "DELAY_TYPE_PONG", label = "Pong", settings = "delay_pong_settings" },
+  { type = "DELAY_TYPE_TAPE", label = "Tape", settings = "delay_tape_settings" },
+  { type = "DELAY_TYPE_ECHOPLEX", label = "Echo Plex", settings = "delay_echoplex_settings" },
+]
+
+[groups.rp500_delay_group]
+entries = [
+  { type = "DELAY_RP500_TYPE_DIGITAL", label = "Digital", settings = "rp500_delay_digital_settings" },
+  { type = "DELAY_RP500_TYPE_ANALOG", label = "Analog", settings = "rp500_delay_analog_settings" },
+  { type = "DELAY_RP500_TYPE_DM", label = "DM Delay", settings = "rp500_delay_dm_settings" },
+  { type = "DELAY_RP500_TYPE_ECHOPLEX", label = "Echo Plex", settings = "rp500_delay_echoplex_settings" },
+  { type = "DELAY_RP500_TYPE_MODULATED", label = "Modulated", settings = "rp500_delay_modulated_settings" },
+  { type = "DELAY_RP500_TYPE_PONG", label = "Pong", settings = "rp500_delay_pong_settings" },
+  { type = "DELAY_RP500_TYPE_REVERSE", label = "Reverse", settings = "rp500_delay_reverse_settings" },
+  { type = "DELAY_RP500_TYPE_TAPE", label = "Tape", settings = "rp500_delay_tape_settings" },
+]
+
+[groups.rp1000_delay_group]
+entries = [
+  { type = "DELAY_RP500_TYPE_DIGITAL", label = "Digital", settings = "rp500_delay_digital_settings" },
+  { type = "DELAY_RP500_TYPE_ANALOG", label = "Analog", settings = "rp500_delay_analog_settings" },
+  { type = "DELAY_RP500_TYPE_DM", label = "DM Delay", settings = "rp500_delay_dm_settings" },
+  { type = "DELAY_RP500_TYPE_ECHOPLEX", label = "Echo Plex", settings = "rp500_delay_echoplex_settings" },
+  { type = "DELAY_RP500_TYPE_MODULATED", label = "Modulated", settings = "rp500_delay_modulated_settings" },
+  { type = "DELAY_RP500_TYPE_PONG", label = "Pong", settings = "rp500_delay_pong_settings" },
+  { type = "DELAY_RP500_TYPE_REVERSE", label = "Reverse", settings = "rp500_delay_reverse_settings" },
+  { type = "DELAY_RP500_TYPE_TAPE", label = "Tape", settings = "rp500_delay_tape_settings" },
+  { type = "DELAY_RP1000_TYPE_LO_FI", label = "Lo Fidelity", settings = "rp1000_delay_lo_fi_settings" },
+  { type = "DELAY_RP1000_TYPE_2_TAP", label = "2-tap", settings = "rp1000_delay_2_tap_settings" },
+]
+
+[groups.gnx3k_reverb_group]
+entries = [
+  { type = "GNX3K_REVERB_TYPE_STUDIO", label = "Studio", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_ROOM", label = "Room", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_CLUB", label = "Club", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_PLATE", label = "Plate", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_HALL", label = "Hall", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_AMPHITHEATER", label = "Amphitheater", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_CHURCH", label = "Church", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_GARAGE", label = "Garage", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_ARENA", label = "Arena", settings = "gnx3k_reverb_settings" },
+  { type = "GNX3K_REVERB_TYPE_SPRING", label = "Spring", settings = "gnx3k_reverb_settings" },
+]
+
+[groups.reverb_group]
+entries = [
+  { type = "REVERB_TYPE_TWIN", label = "Twin", settings = "reverb_twin_settings" },
+  { type = "REVERB_TYPE_LEX_AMBIENCE", label = "Lexicon ambience", settings = "reverb_lex_settings" },
+  { type = "REVERB_TYPE_LEX_STUDIO", label = "Lexicon studio", settings = "reverb_lex_settings" },
+  { type = "REVERB_TYPE_LEX_ROOM", label = "Lexicon room", settings = "reverb_lex_settings" },
+  { type = "REVERB_TYPE_LEX_HALL", label = "Lexicon hall", settings = "reverb_lex_settings" },
+  { type = "REVERB_TYPE_EMT240_PLATE", label = "EMT240 Plate", settings = "reverb_lex_settings" },
+]
+
+[groups.rp150_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Super Lead Plexi", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC30TB", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark II", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Acoustic", settings = "rp250_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp250_amp_settings2" },
+]
+
+[groups.rp155_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Super Lead Plexi", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC15", label = "AC15", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC30TB", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark II", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Acoustic", settings = "rp250_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp250_amp_settings2" },
+]
+
+[groups.rp250_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Super Lead Plexi", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC15", label = "AC15", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC30TB", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark II", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Acoustic", settings = "rp250_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp250_amp_settings2" },
+]
+
+[groups.rp255_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Super Lead Plexi", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC15", label = "AC15", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC30TB", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark II", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SOLDANO_100", label = "Soldano 100", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp250_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Acoustic", settings = "rp250_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp250_amp_settings2" },
+]
+
+[groups.rp355_amp_select_group]
+entries = [
+  { type = "AMP_CHANNEL_A", label = "A" },
+  { type = "AMP_CHANNEL_B", label = "B" },
+]
+
+[groups.rp355_amp_group_A]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Plexi Lead", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_AC15", label = "AC-15", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_AC30TB", label = "AC-30 TB", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark IIC", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_SOLDANO_100", label = "Soldano 100", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright Clean", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_CHUNK", label = "Chunk", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean Tube", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_GSP2101_CLEAN_TUBE", label = "GSP2101 Clean Tube", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_GSP2101_SAT_TUBE", label = "GSP2101 Sat Tube", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_MONSTER", label = "Monster", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_TWEEDFACE", label = "Tweedface", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BLACKBASS", label = "Blackbass", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_STONER_ROCK", label = "Stoner Rock", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_DARK_METAL", label = "Dark Metal", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_BROWN_SOUND", label = "Brown Sound", settings = "rp355_amp_settings_A" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Dread Acoustic", settings = "rp355_amp_settings2_A" },
+  { type = "AMP_TYPE_JUMBO_ACOUSTIC", label = "Jumbo Acoustic", settings = "rp355_amp_settings2_A" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp355_amp_settings2_A" },
+]
+
+[groups.rp355_amp_group_B]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Plexi Lead", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_AC15", label = "AC-15", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_AC30TB", label = "AC-30 TB", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark IIC", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_SOLDANO_100", label = "Soldano 100", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright Clean", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_CHUNK", label = "Chunk", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean Tube", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_GSP2101_CLEAN_TUBE", label = "GSP2101 Clean Tube", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_GSP2101_SAT_TUBE", label = "GSP2101 Sat Tube", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_MONSTER", label = "Monster", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_TWEEDFACE", label = "Tweedface", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BLACKBASS", label = "Blackbass", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_STONER_ROCK", label = "Stoner Rock", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_DARK_METAL", label = "Dark Metal", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_BROWN_SOUND", label = "Brown Sound", settings = "rp355_amp_settings_B" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Dread Acoustic", settings = "rp355_amp_settings2_B" },
+  { type = "AMP_TYPE_JUMBO_ACOUSTIC", label = "Jumbo Acoustic", settings = "rp355_amp_settings2_B" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp355_amp_settings2_B" },
+]
+
+[groups.rp500_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BROWN_BASSMAN", label = "Brown Bassman", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Plexi Lead", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM2000", label = "JCM2000", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_AC15", label = "AC-15", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC-30 TB", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark IIC", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_IV", label = "Boogie Mark IV", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TRIPLE_RECTIFIER", label = "Triple Rectifier", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_LEGACY_VL100", label = "Legacy VL-100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLDANO_100", label = "Soldano 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SUPERGROUP", label = "Supergroup", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GA40", label = "GA-40", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_OR120", label = "OR-120", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_PV5150II", label = "PV 5150II", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_RG100", label = "RG100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JC120_JAZZ", label = "JC-120 Jazz", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLAR100", label = "Solar 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright Clean", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_CHUNK", label = "Chunk", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLUES", label = "Blues", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_FUZZ", label = "Fuzz", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SPANK", label = "Spank", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GSP2101_CLEAN_TUBE", label = "GSP2101 Clean Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GSP2101_SAT_TUBE", label = "GSP2101 Sat Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_CRUNCH", label = "Crunch", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MONSTER", label = "Monster", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEEDFACE", label = "Tweedface", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKBASS", label = "Blackbass", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_STONER_ROCK", label = "Stoner Rock", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DARK_METAL", label = "Dark Metal", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TRANSISTOR", label = "Transistor", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BROWN_SOUND", label = "Brown Sound", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MOSH", label = "Mosh", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Dread Acoustic", settings = "rp500_amp_settings2" },
+  { type = "AMP_TYPE_JUMBO_ACOUSTIC", label = "Jumbo Acoustic", settings = "rp500_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp500_amp_settings3" },
+]
+
+[groups.rp1000_amp_group]
+entries = [
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BROWN_BASSMAN", label = "Brown Bassman", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Plexi Lead", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JCM2000", label = "JCM2000", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_AC15", label = "AC-15", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_AC30TB", label = "AC-30 TB", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark IIC", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BOOGIE_MARK_IV", label = "Boogie Mark IV", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TRIPLE_RECTIFIER", label = "Triple Rectifier", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_22_CALIBR", label = ".22 Caliber", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_LEGACY_VL100", label = "Legacy VL-100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_CHIEF", label = "Matchless Chieftan", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLDANO_100", label = "Soldano 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SUPERGROUP", label = "Supergroup", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GA40", label = "GA-40", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_OR120", label = "OR-120", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_PV5150II", label = "PV 5150II", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_RG100", label = "RG100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_JC120_JAZZ", label = "JC-120 Jazz", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLAR100", label = "Solar 100", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SOLO", label = "Solo", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_METAL", label = "Metal", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright Clean", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_CHUNK", label = "Chunk", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLUES", label = "Blues", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_FUZZ", label = "Fuzz", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_SPANK", label = "Spank", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GSP2101_CLEAN_TUBE", label = "GSP2101 Clean Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_GSP2101_SAT_TUBE", label = "GSP2101 Sat Tube", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_CRUNCH", label = "Crunch", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MONSTER", label = "Monster", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TWEEDFACE", label = "Tweedface", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BLACKBASS", label = "Blackbass", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_STONER_ROCK", label = "Stoner Rock", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_DARK_METAL", label = "Dark Metal", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_TRANSISTOR", label = "Transistor", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_BROWN_SOUND", label = "Brown Sound", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_MOSH", label = "Mosh", settings = "rp500_amp_settings" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Dread Acoustic", settings = "rp500_amp_settings2" },
+  { type = "AMP_TYPE_JUMBO_ACOUSTIC", label = "Jumbo Acoustic", settings = "rp500_amp_settings2" },
+  { type = "AMP_TYPE_DIRECT", label = "Direct", settings = "rp500_amp_settings3" },
+]
+
+[groups.gnx3k_amp_group]
+entries = [
+  { type = "AMP_TYPE_DIRECT", label = "Direct" },
+  { type = "AMP_TYPE_TWEED_CHAMP", label = "Tweed Champ" },
+  { type = "AMP_TYPE_TWEED_DELUXE", label = "Tweed Deluxe" },
+  { type = "AMP_TYPE_TWEED_BASSMAN", label = "Tweed Bassman" },
+  { type = "AMP_TYPE_BROWN_BASSMAN", label = "Brown Bassman" },
+  { type = "AMP_TYPE_BLACKFACE_TWIN", label = "Blackface Twin" },
+  { type = "AMP_TYPE_BLACKFACE_DELUXE", label = "Blackface Deluxe" },
+  { type = "AMP_TYPE_PLEXI_JTM_45", label = "Plexi JTM-45" },
+  { type = "AMP_TYPE_SUPER_LEAD_PLEXI", label = "Plexi Lead" },
+  { type = "AMP_TYPE_68_MARSHALL_JUMP", label = "Plexi Jump Panel" },
+  { type = "AMP_TYPE_MASTER_VOLUME", label = "Master Volume" },
+  { type = "AMP_TYPE_JCM800", label = "JCM800" },
+  { type = "AMP_TYPE_JCM900", label = "JCM900" },
+  { type = "AMP_TYPE_JCM2000", label = "JCM2000" },
+  { type = "AMP_TYPE_BOOGIE_MARK_II", label = "Boogie Mark II" },
+  { type = "AMP_TYPE_DUAL_RECTIFIER", label = "Dual Rectifier" },
+  { type = "AMP_TYPE_AC15", label = "AC-15" },
+  { type = "AMP_TYPE_AC30TB", label = "AC-30 TB" },
+  { type = "AMP_TYPE_HIWATT_100", label = "Hiwatt 100" },
+  { type = "AMP_TYPE_SOLO", label = "Solo" },
+  { type = "AMP_TYPE_MATCHLESS_HC30", label = "Matchless HC30" },
+  { type = "AMP_TYPE_LEGACY_VL100", label = "Legacy VL-100" },
+  { type = "AMP_TYPE_GSP2101_CLEAN_TUBE", label = "GSP2101 Clean Tube" },
+  { type = "AMP_TYPE_GSP2101_SAT_TUBE", label = "GSP2101 Sat Tube" },
+  { type = "AMP_TYPE_SPANK", label = "Spank" },
+  { type = "AMP_TYPE_METAL", label = "Metal" },
+  { type = "AMP_TYPE_BRIGHT", label = "Bright Clean" },
+  { type = "AMP_TYPE_CHUNK", label = "Chunk" },
+  { type = "AMP_TYPE_DIGITECH_CLEAN", label = "Clean Tube" },
+  { type = "AMP_TYPE_CRUNCH", label = "Crunch" },
+  { type = "AMP_TYPE_HIGH_GAIN", label = "High Gain" },
+  { type = "AMP_TYPE_BLUES", label = "Blues" },
+  { type = "AMP_TYPE_FUZZ", label = "Fuzz" },
+  { type = "AMP_TYPE_JUMBO_ACOUSTIC", label = "Jumbo Acoustic" },
+  { type = "AMP_TYPE_ACOUSTIC", label = "Dread Acoustic" },
+  { type = "AMP_TYPE_SVT_ROCK_BASS", label = "SVT Rock Bass" },
+  { type = "AMP_TYPE_SVT_CLASSIC_BASS", label = "SVT Classic Bass" },
+  { type = "AMP_TYPE_PEG_B15_BASS", label = "Peg B-15 Bass" },
+  { type = "AMP_TYPE_BASIC_BASS", label = "Basic Bass" },
+  { type = "AMP_TYPE_SHOWMAN_BASS", label = "Showman Bass" },
+  { type = "AMP_TYPE_ASH_MODERN_BASS", label = "Ash Modern Bass" },
+  { type = "AMP_TYPE_BRIT_BASS", label = "Brit Bass" },
+  { type = "AMP_TYPE_SOLAR_BASS", label = "Solar 200s Bass" },
+  { type = "AMP_TYPE_BOOGIE_BASS", label = "Boogie Bass" },
+  { type = "AMP_TYPE_HART_BASS", label = "Hart Bass" },
+]
+
+[groups.rp250_eq_group]
+entries = [
+  { type = "EQ_TYPE_BRIGHT", label = "Bright", settings = "rp250_eq_settings" },
+  { type = "EQ_TYPE_MIDBOOST", label = "Mid Boost", settings = "rp250_eq_settings" },
+  { type = "EQ_TYPE_SCOOP", label = "Scoop", settings = "rp250_eq_settings" },
+  { type = "EQ_TYPE_WARM", label = "Warm", settings = "rp250_eq_settings" },
+]
+
+[groups.rp355_eq_group_A]
+entries = [
+  { type = "EQ_TYPE_BRIGHT", label = "Bright", settings = "rp355_eq_settings_A" },
+  { type = "EQ_TYPE_MIDBOOST", label = "Mid Boost", settings = "rp355_eq_settings_A" },
+  { type = "EQ_TYPE_SCOOP", label = "Scoop", settings = "rp355_eq_settings_A" },
+  { type = "EQ_TYPE_WARM", label = "Warm", settings = "rp355_eq_settings_A" },
+]
+
+[groups.rp355_eq_group_B]
+entries = [
+  { type = "EQ_TYPE_BRIGHT", label = "Bright", settings = "rp355_eq_settings_B" },
+  { type = "EQ_TYPE_MIDBOOST", label = "Mid Boost", settings = "rp355_eq_settings_B" },
+  { type = "EQ_TYPE_SCOOP", label = "Scoop", settings = "rp355_eq_settings_B" },
+  { type = "EQ_TYPE_WARM", label = "Warm", settings = "rp355_eq_settings_B" },
+]
+
+[groups.rp500_eq_group]
+entries = [
+  { type = -1, settings = "rp500_eq_settings" },
+]
+
+[groups.rp150_amp_cab_group]
+entries = [
+  { type = "AMP_CAB_DIRECT", label = "Direct" },
+  { type = "AMP_CAB_DELUXE", label = "Deluxe 1x12" },
+  { type = "AMP_CAB_TWIN", label = "Twin 2x12" },
+  { type = "AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "AMP_CAB_BASSMAN", label = "Bassman 4x10" },
+  { type = "AMP_CAB_BRITISH4_12", label = "British 4x12" },
+  { type = "AMP_CAB_VINTAGE", label = "Vintage V30 4x12" },
+  { type = "AMP_CAB_DIGI_SOLO", label = "DigiTech Solo 4x12" },
+  { type = "AMP_CAB_DIGI_BRIGHT", label = "DigiTech Bright 2x12" },
+  { type = "AMP_CAB_DIGI_METAL", label = "DigiTech Metal 4x12" },
+  { type = "AMP_CAB_DIGI_ROCK", label = "DigiTech Rock 4x12" },
+  { type = "AMP_CAB_DIGI_ALT", label = "DigiTech Alt 4x12" },
+  { type = "AMP_CAB_DIGI_VNTG", label = "DigiTech Vntg 4x12" },
+]
+
+[groups.rp250_amp_cab_group]
+entries = [
+  { type = "AMP_CAB_DIRECT", label = "Direct" },
+  { type = "AMP_CAB_CHAMP", label = "Champ 1x8" },
+  { type = "AMP_CAB_DELUXE", label = "Deluxe 1x12" },
+  { type = "AMP_CAB_TWIN", label = "Twin 2x12" },
+  { type = "AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "AMP_CAB_BASSMAN", label = "Bassman 4x10" },
+  { type = "AMP_CAB_BRITISH4_12", label = "British 4x12" },
+  { type = "AMP_CAB_BRITISH_GREEN", label = "British Green 4x12" },
+  { type = "AMP_CAB_VINTAGE", label = "Vintage V30 4x12" },
+  { type = "AMP_CAB_DIGI_SOLO", label = "DigiTech Solo 4x12" },
+  { type = "AMP_CAB_DIGI_BRIGHT", label = "DigiTech Bright 2x12" },
+  { type = "AMP_CAB_DIGI_METAL", label = "DigiTech Metal 4x12" },
+  { type = "AMP_CAB_DIGI_ROCK", label = "DigiTech Rock 4x12" },
+  { type = "AMP_CAB_DIGI_ALT", label = "DigiTech Alt 4x12" },
+  { type = "AMP_CAB_DIGI_VNTG", label = "DigiTech Vntg 4x12" },
+]
+
+[groups.rp355_amp_cab_group]
+entries = [
+  { type = "AMP_CAB_DIRECT", label = "Direct" },
+  { type = "AMP_CAB_CHAMP", label = "Champ 1x8" },
+  { type = "AMP_CAB_DELUXE", label = "Deluxe 1x12" },
+  { type = "AMP_CAB_DELUXE_REVERB", label = "Deluxe Reverb 1x12" },
+  { type = "AMP_CAB_BLONDE2_12", label = "Blonde 2x12" },
+  { type = "AMP_CAB_TWIN", label = "Twin 2x12" },
+  { type = "AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "AMP_CAB_BASSMAN", label = "Bassman 4x10" },
+  { type = "AMP_CAB_BRITISH4_12", label = "British 4x12" },
+  { type = "AMP_CAB_BRITISH_GREEN", label = "British Green 4x12" },
+  { type = "AMP_CAB_FANE4_12", label = "Fane 4x12" },
+  { type = "AMP_CAB_BOUTIQUE4_12", label = "Boutique 4x12" },
+  { type = "AMP_CAB_VINTAGE", label = "Vintage V30 4x12" },
+  { type = "AMP_CAB_DIGI_SOLO", label = "DigiTech Solo 4x12" },
+  { type = "AMP_CAB_DIGI_BRIGHT", label = "DigiTech Bright 2x12" },
+  { type = "AMP_CAB_DIGI_METAL", label = "DigiTech Metal 4x12" },
+  { type = "AMP_CAB_DIGI_ROCK", label = "DigiTech Rock 4x12" },
+  { type = "AMP_CAB_DIGI_ALT", label = "DigiTech Alt 4x12" },
+  { type = "AMP_CAB_DIGI_VNTG", label = "DigiTech Vntg 4x12" },
+]
+
+[groups.rp500_amp_cab_group]
+entries = [
+  { type = "AMP_CAB_DIRECT", label = "Direct" },
+  { type = "AMP_CAB_CHAMP", label = "Champ" },
+  { type = "AMP_CAB_DELUXE", label = "Deluxe" },
+  { type = "AMP_CAB_DELUXE_REVERB", label = "Deluxe Reverb 1x12" },
+  { type = "AMP_CAB_BRITISH1_12", label = "British 1x12" },
+  { type = "AMP_CAB_GA1_12", label = "GA 1x12" },
+  { type = "AMP_CAB_BLONDE2_12", label = "Blonde 2x12" },
+  { type = "AMP_CAB_TWIN", label = "Twin 2x12" },
+  { type = "AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "AMP_CAB_JAZZ2_12", label = "Jazz 2x12" },
+  { type = "AMP_CAB_BASSMAN", label = "Bassman 4x10" },
+  { type = "AMP_CAB_BRITISH4_12", label = "British 4x12" },
+  { type = "AMP_CAB_BRITISH_GREEN", label = "Greenback 4x12" },
+  { type = "AMP_CAB_FANE4_12", label = "Fane 4x12" },
+  { type = "AMP_CAB_BOUTIQUE4_12", label = "Boutique 4x12" },
+  { type = "AMP_CAB_VINTAGE", label = "Vintage 4x12" },
+  { type = "AMP_CAB_RECTO4_12", label = "Recto 4x12" },
+  { type = "AMP_CAB_DIGI_SOLO", label = "DigiTech Solo 4x12" },
+  { type = "AMP_CAB_DIGI_BRIGHT", label = "DigiTech Bright 2x12" },
+  { type = "AMP_CAB_DIGI_METAL", label = "DigiTech Metal 4x12" },
+  { type = "AMP_CAB_DIGI_ROCK", label = "DigiTech Rock 4x12" },
+  { type = "AMP_CAB_DIGI_ALT", label = "DigiTech Alt 4x12" },
+  { type = "AMP_CAB_DIGI_VNTG", label = "DigiTech Vintage 4x12" },
+  { type = "AMP_CAB_DIGI_CHUNK", label = "DigiTech Chunk 4x12" },
+  { type = "AMP_CAB_DIGI_SPANK2_12", label = "DigiTech Spank 2x12" },
+  { type = "AMP_CAB_DIGI_SPKR_COMP", label = "DigiTech Spkr Comp" },
+]
+
+[groups.rp1000_amp_cab_group]
+entries = [
+  { type = "AMP_CAB_DIRECT", label = "Direct" },
+  { type = "AMP_CAB_CHAMP", label = "Champ" },
+  { type = "AMP_CAB_DELUXE", label = "Deluxe" },
+  { type = "AMP_CAB_DELUXE_REVERB", label = "Deluxe Reverb 1x12" },
+  { type = "AMP_CAB_BRITISH1_12", label = "British 1x12" },
+  { type = "AMP_CAB_GA1_12", label = "GA 1x12" },
+  { type = "AMP_CAB_BLONDE2_12", label = "Blonde 2x12" },
+  { type = "AMP_CAB_TWIN", label = "Twin 2x12" },
+  { type = "AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "AMP_CAB_JAZZ2_12", label = "Jazz 2x12" },
+  { type = "AMP_CAB_JBL_215", label = "JBL/Lansing Enclosure" },
+  { type = "AMP_CAB_BASSMAN", label = "Bassman 4x10" },
+  { type = "AMP_CAB_BRITISH4_12", label = "British 4x12" },
+  { type = "AMP_CAB_BRITISH_GREEN", label = "Greenback 4x12" },
+  { type = "AMP_CAB_FANE4_12", label = "Fane 4x12" },
+  { type = "AMP_CAB_BOUTIQUE4_12", label = "Boutique 4x12" },
+  { type = "AMP_CAB_VINTAGE", label = "Vintage 4x12" },
+  { type = "AMP_CAB_RECTO4_12", label = "Recto 4x12" },
+  { type = "AMP_CAB_DIGI_SOLO", label = "DigiTech Solo 4x12" },
+  { type = "AMP_CAB_DIGI_BRIGHT", label = "DigiTech Bright 2x12" },
+  { type = "AMP_CAB_DIGI_METAL", label = "DigiTech Metal 4x12" },
+  { type = "AMP_CAB_DIGI_ROCK", label = "DigiTech Rock 4x12" },
+  { type = "AMP_CAB_DIGI_ALT", label = "DigiTech Alt 4x12" },
+  { type = "AMP_CAB_DIGI_VNTG", label = "DigiTech Vintage 4x12" },
+  { type = "AMP_CAB_DIGI_CHUNK", label = "DigiTech Chunk 4x12" },
+  { type = "AMP_CAB_DIGI_SPANK2_12", label = "DigiTech Spank 2x12" },
+  { type = "AMP_CAB_DIGI_SPKR_COMP", label = "DigiTech Spkr Comp" },
+]
+
+[groups.gnx3k_amp_cab_group]
+entries = [
+  { type = "GNX_AMP_CAB_DIRECT", label = "Direct" },
+  { type = "GNX_AMP_CAB_TWEED1_8", label = "Tweed 1x8" },
+  { type = "GNX_AMP_CAB_TWEED1_12", label = "Tweed 1x12" },
+  { type = "GNX_AMP_CAB_BLACKFACE1_12", label = "Blackface 1x12" },
+  { type = "GNX_AMP_CAB_BRITISH1_12", label = "British 1x12" },
+  { type = "GNX_AMP_CAB_BLACKFACE2_12", label = "Blackface 2x12" },
+  { type = "GNX_AMP_CAB_BLONDE2_12", label = "Blonde 2x12" },
+  { type = "GNX_AMP_CAB_BRITISH2_12", label = "British 2x12" },
+  { type = "GNX_AMP_CAB_TWEED4_10", label = "Tweed 4x10" },
+  { type = "GNX_AMP_CAB_BRITISH_70_4_12", label = "British 70 4x12" },
+  { type = "GNX_AMP_CAB_BRITISH_GREEN4_12", label = "British Green 4x12" },
+  { type = "GNX_AMP_CAB_STRAIGHT_V30_4_12", label = "Straight V30 4x12" },
+  { type = "GNX_AMP_CAB_SLANT_V30_4_12", label = "Slant V30 4x12" },
+  { type = "GNX_AMP_CAB_FANE4_12", label = "Fane 4x12" },
+  { type = "GNX_AMP_CAB_2101_SPKR_COMP", label = "2101 Spkr Comp" },
+  { type = "GNX_AMP_CAB_DIGI_SPANK", label = "Digitech Spank 4x12" },
+  { type = "GNX_AMP_CAB_DIGI_SOLO", label = "Digitech Solo 4x12" },
+  { type = "GNX_AMP_CAB_DIGI_METAL", label = "Digitech Metal 4x12" },
+  { type = "GNX_AMP_CAB_DIGI_BRIGHT", label = "Digitech Bright 4x12" },
+  { type = "GNX_AMP_CAB_DIGI_CHUNK", label = "Digitech Chunk 4x12" },
+  { type = "GNX_AMP_CAB_JUMBO_ACOUSTIC", label = "Jumbo Acoustic" },
+  { type = "GNX_AMP_CAB_DREAD_ACOUSTIC", label = "Dread Acoustic" },
+  { type = "GNX_AMP_CAB_HART_BASS1_15", label = "Hart Bass 1x15" },
+  { type = "GNX_AMP_CAB_BASIC_BASS1_15", label = "Basic Bass 1x15" },
+  { type = "GNX_AMP_CAB_PORTA_BASS1_15", label = "Porta Bass 1x15" },
+  { type = "GNX_AMP_CAB_REFLEX1_18", label = "Reflex 1x18" },
+  { type = "GNX_AMP_CAB_SOLAR_BASS2_15", label = "Solar Bass 2x15" },
+  { type = "GNX_AMP_CAB_DE_BASS4_10", label = "DE Bass 4x10" },
+  { type = "GNX_AMP_CAB_ASH_BASS4_10", label = "Ash Bass 4x10" },
+  { type = "GNX_AMP_CAB_GOLIATH_BASS4_10", label = "Goliath Bass 4x10" },
+  { type = "GNX_AMP_CAB_HART_BASS4_10", label = "Hart Bass 4x10" },
+  { type = "GNX_AMP_CAB_SVT_BASS8_10", label = "SVT Bass 8x10" },
+]
+
+[groups.gnx3k_ch1_cab_tuning_group]
+entries = [
+  { type = -1, settings = "gnx3k_ch1_cab_tuning_settings" },
+]
+
+[groups.gnx3k_ch2_cab_tuning_group]
+entries = [
+  { type = -1, settings = "gnx3k_ch2_cab_tuning_settings" },
+]
+
+[groups.gnx3k_ch1_amp_eq_group]
+entries = [
+  { type = -1, settings = "gnx3k_ch1_amp_eq_settings" },
+]
+
+[groups.gnx3k_ch2_amp_eq_group]
+entries = [
+  { type = -1, settings = "gnx3k_ch2_amp_eq_settings" },
+]
+
+[groups.tone_lib_group]
+entries = [
+  { type = "TONE_LIB_CUSTOM", label = "None" },
+  { type = "TONE_LIB_OVERDRIVE", label = "Overdrive" },
+  { type = "TONE_LIB_ROCK1", label = "Rock 1" },
+  { type = "TONE_LIB_ROCK2", label = "Rock 2" },
+  { type = "TONE_LIB_BLUES1", label = "Blues 1" },
+  { type = "TONE_LIB_BLUES2", label = "Blues 2" },
+  { type = "TONE_LIB_METAL1", label = "Metal 1" },
+  { type = "TONE_LIB_METAL2", label = "Metal 2" },
+  { type = "TONE_LIB_COUNTRY1", label = "Country 1" },
+  { type = "TONE_LIB_COUNTRY2", label = "Country 2" },
+  { type = "TONE_LIB_WARM_DRIVE", label = "Warm Drive" },
+  { type = "TONE_LIB_CRUNCH", label = "Crunch" },
+  { type = "TONE_LIB_TEXAS_TONE", label = "Texas Tone" },
+  { type = "TONE_LIB_ROCKABILLY", label = "Rockabilly" },
+  { type = "TONE_LIB_SOLO1", label = "Solo 1" },
+  { type = "TONE_LIB_SOLO2", label = "Solo 2" },
+  { type = "TONE_LIB_ROCKWAH", label = "Rock Wah" },
+  { type = "TONE_LIB_CHUNKY", label = "Chunky" },
+  { type = "TONE_LIB_SMOOTH", label = "Smooth" },
+  { type = "TONE_LIB_HEAVY", label = "Heavy" },
+  { type = "TONE_LIB_CLEAN1", label = "Clean 1" },
+  { type = "TONE_LIB_CLEAN2", label = "Clean 2" },
+  { type = "TONE_LIB_BRITISH1", label = "British 1" },
+  { type = "TONE_LIB_BRITISH2", label = "British 2" },
+  { type = "TONE_LIB_AMERICAN1", label = "American 1" },
+  { type = "TONE_LIB_AMERICAN2", label = "American 2" },
+  { type = "TONE_LIB_TUBE_DRIVE", label = "Tube Drive" },
+  { type = "TONE_LIB_DISTORTION", label = "Distortion" },
+  { type = "TONE_LIB_SCOOPED", label = "Scooped" },
+  { type = "TONE_LIB_PUNCHY", label = "Punchy" },
+  { type = "TONE_LIB_BRIGHT_CLEAN", label = "Bright Clean" },
+]
+
+[groups.effects_lib_group]
+entries = [
+  { type = "EFFECTS_LIB_CUSTOM", label = "None" },
+  { type = "EFFECTS_LIB_CHORUS", label = "Chorus" },
+  { type = "EFFECTS_LIB_PHASER", label = "Phaser" },
+  { type = "EFFECTS_LIB_FLANGER", label = "Flanger" },
+  { type = "EFFECTS_LIB_PITCH", label = "Pitch" },
+  { type = "EFFECTS_LIB_TREMOLO", label = "Tremolo" },
+  { type = "EFFECTS_LIB_ROTARY", label = "Rotary" },
+  { type = "EFFECTS_LIB_ENVELOPE", label = "Envelope Filter" },
+  { type = "EFFECTS_LIB_DIGITAL", label = "Digital Delay" },
+  { type = "EFFECTS_LIB_ANALOG", label = "Analog Delay" },
+  { type = "EFFECTS_LIB_PONG", label = "Pong Delay" },
+  { type = "EFFECTS_LIB_MOD", label = "Mod Delay" },
+  { type = "EFFECTS_LIB_TAPE", label = "Tape Delay" },
+  { type = "EFFECTS_LIB_HALL", label = "Hall Reverb" },
+  { type = "EFFECTS_LIB_PLATE", label = "Plate Reverb" },
+  { type = "EFFECTS_LIB_SPRING", label = "Spring Reverb" },
+  { type = "EFFECTS_LIB_CHORUS_DIGITAL", label = "Chorus + Digital Delay" },
+  { type = "EFFECTS_LIB_CHORUS_DELAY_REVERB", label = "Chorus + Delay + Reverb" },
+  { type = "EFFECTS_LIB_FLANGER_ANALOG", label = "Flanger + Analog Delay" },
+  { type = "EFFECTS_LIB_PHASER_TAPE", label = "Phaser + Tape Delay" },
+  { type = "EFFECTS_LIB_PHASER_MOD", label = "Phaser + Mod Delay" },
+  { type = "EFFECTS_LIB_PHASER_ROOM", label = "Phaser + Room Reverb" },
+  { type = "EFFECTS_LIB_DIGITAL_HALL", label = "Digital Delay + Hall Reverb" },
+  { type = "EFFECTS_LIB_ANALOG_SPRING", label = "Analog Delay + Spring Reverb" },
+  { type = "EFFECTS_LIB_CHORUS_HALL", label = "Chorus + Hall Reverb" },
+  { type = "EFFECTS_LIB_PONG_HALL", label = "Pong Delay + Hall Reverb" },
+  { type = "EFFECTS_LIB_TAPE_SPRING", label = "Tape Delay + Spring Reverb" },
+  { type = "EFFECTS_LIB_TREMOLO_TAPE", label = "Tremolo + Tape Delay" },
+  { type = "EFFECTS_LIB_PITCH_DIGITAL", label = "Pitch + Digital Delay" },
+  { type = "EFFECTS_LIB_MOD_PLATE", label = "Mod Delay + Plate Reverb" },
+  { type = "EFFECTS_LIB_ROTARY_TAPE", label = "Rotary + Tape Delay" },
+]
+
+[groups.tone_lib_level_a_group]
+entries = [
+  { type = -1, settings = "tone_lib_level_a_settings" },
+]
+
+[groups.tone_lib_level_b_group]
+entries = [
+  { type = -1, settings = "tone_lib_level_b_settings" },
+]
+
+[groups.pickup_group]
+entries = [
+  { type = "PICKUP_TYPE_HB_SC", label = "HB>SC" },
+  { type = "PICKUP_TYPE_SC_HB", label = "SC>HB" },
+]
+
+[groups.pre_post_group]
+entries = [
+  { type = "CHORUSFX_PRE", label = "Pre Amp" },
+  { type = "CHORUSFX_POST", label = "Post Amp" },
+]
+
+[groups.delay_mult_group]
+entries = [
+  { type = "DELAY_3_QUARTR", label = "3 Quarter" },
+  { type = "DELAY_EIGHT", label = "Eighth" },
+  { type = "DELAY_DOTEIGHT", label = "Dot Eighth" },
+  { type = "DELAY_QUARTER", label = "Quarter" },
+  { type = "DELAY_HALF", label = "Half" },
+]
+
+[slots.gnx3k_wah_effect]
+entries = [
+  { on_off = "WAH_ON_OFF", type = "WAH_TYPE", position = "WAH_POSITION", group = "gnx3k_wah_group" },
+]
+
+[slots.wah_effect]
+entries = [
+  { on_off = "WAH_ON_OFF", type = "WAH_TYPE", position = "WAH_POSITION", group = "wah_group" },
+]
+
+[slots.expression_pedal_assign_effect]
+entries = [
+  { type = "EXP_TYPE", position = "EXP_POSITION", group = "expression_pedal_assign_group" },
+]
+
+[slots.gnx3k_whammy_effect]
+entries = [
+  { on_off = "GNX3K_WHAM_ENABLE", type = "GNX3K_WHAM_TYPE", position = "GNX3K_WHAM_POSITION", group = "gnx3k_whammy_group" },
+]
+
+[slots.gnx3k_preset_effect]
+entries = [
+  { group = "gnx3k_preset_group" },
+]
+
+[slots.rp250_comp_effect]
+entries = [
+  { on_off = "COMP_ON_OFF", type = "COMP_TYPE", position = "COMP_POSITION", group = "rp250_comp_group" },
+]
+
+[slots.rp355_comp_effect]
+entries = [
+  { on_off = "COMP_ON_OFF", type = "COMP_TYPE", position = "COMP_POSITION", group = "rp355_comp_group" },
+]
+
+[slots.gnx_comp_effect]
+entries = [
+  { label = "Compressor", on_off = "COMP_ON_OFF", position = "COMP_POSITION", group = "gnx_comp_group" },
+]
+
+[slots.rp500_comp_effect]
+entries = [
+  { on_off = "COMP_ON_OFF", type = "COMP_TYPE", position = "COMP_POSITION", group = "rp500_comp_group" },
+]
+
+[slots.rp150_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp150_dist_group" },
+]
+
+[slots.rp155_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp155_dist_group" },
+]
+
+[slots.rp250_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp250_dist_group" },
+]
+
+[slots.rp355_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp355_dist_group" },
+]
+
+[slots.rp500_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp500_dist_group" },
+]
+
+[slots.rp1000_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "rp1000_dist_group" },
+]
+
+[slots.gnx4_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "gnx4_dist_group" },
+]
+
+[slots.gnx3k_dist_effect]
+entries = [
+  { on_off = "DIST_ON_OFF", type = "DIST_TYPE", position = "DIST_POSITION", group = "gnx3k_dist_group" },
+]
+
+[slots.gnx3k_noisegate_effect]
+entries = [
+  { on_off = "NOISEGATE_ON_OFF", type = "NOISEGATE_TYPE", position = "NOISEGATE_POSITION", group = "gnx3k_noisegate_group" },
+]
+
+[slots.noisegate_effect]
+entries = [
+  { on_off = "NOISEGATE_ON_OFF", type = "NOISEGATE_TYPE", position = "NOISEGATE_POSITION", group = "noisegate_group" },
+]
+
+[slots.gnx4_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "gnx4_chorusfx_group" },
+]
+
+[slots.gnx3k_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "gnx3k_chorusfx_group" },
+]
+
+[slots.rp150_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp155_chorusfx_group" },
+]
+
+[slots.rp250_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp250_chorusfx_group" },
+]
+
+[slots.rp255_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp255_chorusfx_group" },
+]
+
+[slots.rp355_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp355_chorusfx_group" },
+  { label = "Position", type = "CHORUSFX_PRE_POST", position = "CHORUSFX_POSITION", group = "pre_post_group" },
+]
+
+[slots.rp355_lfo1_effect]
+entries = [
+  { type = "LFO_TYPE", position = "LFO1_POSITION", group = "rp355_lfo1_group" },
+]
+
+[slots.rp355_lfo2_effect]
+entries = [
+  { type = "LFO_TYPE", position = "LFO2_POSITION", group = "rp355_lfo2_group" },
+]
+
+[slots.rp500_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp500_chorusfx_group" },
+]
+
+[slots.rp1000_chorusfx_effect]
+entries = [
+  { on_off = "CHORUSFX_ON_OFF", type = "CHORUSFX_TYPE", position = "CHORUSFX_POSITION", group = "rp1000_chorusfx_group" },
+  { label = "Position", type = "CHORUSFX_PRE_POST", position = "CHORUSFX_POSITION", group = "pre_post_group" },
+]
+
+[slots.gnx3k_delay_effect]
+entries = [
+  { on_off = "DELAY_ON_OFF", type = "DELAY_TYPE", position = "DELAY_POSITION", group = "gnx3k_delay_group" },
+]
+
+[slots.rp250_delay_effect]
+entries = [
+  { on_off = "DELAY_ON_OFF", type = "DELAY_TYPE", position = "DELAY_POSITION", group = "rp250_delay_group" },
+]
+
+[slots.rp355_delay_effect]
+entries = [
+  { on_off = "DELAY_ON_OFF", type = "DELAY_TYPE", position = "DELAY_POSITION", group = "rp355_delay_group" },
+]
+
+[slots.rp500_delay_effect]
+entries = [
+  { on_off = "DELAY_ON_OFF", type = "DELAY_TYPE", position = "DELAY_POSITION", group = "rp500_delay_group" },
+]
+
+[slots.rp1000_delay_effect]
+entries = [
+  { on_off = "DELAY_ON_OFF", type = "DELAY_TYPE", position = "DELAY_POSITION", group = "rp1000_delay_group" },
+  { type = "DELAY_MULTIPLIER", position = "DELAY_POSITION", group = "delay_mult_group" },
+]
+
+[slots.gnx3k_reverb_effect]
+entries = [
+  { on_off = "REVERB_ON_OFF", type = "REVERB_TYPE", position = "REVERB_POSITION", group = "gnx3k_reverb_group" },
+]
+
+[slots.reverb_effect]
+entries = [
+  { on_off = "REVERB_ON_OFF", type = "REVERB_TYPE", position = "REVERB_POSITION", group = "reverb_group" },
+]
+
+[slots.rp150_amp_effect]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp150_amp_group" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp150_amp_cab_group" },
+]
+
+[slots.rp155_amp_effect]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp155_amp_group" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp150_amp_cab_group" },
+]
+
+[slots.rp250_amp_effect]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp250_amp_group" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp250_amp_cab_group" },
+]
+
+[slots.rp255_amp_effect]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp255_amp_group" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp250_amp_cab_group" },
+]
+
+[slots.rp355_select_amp_effect]
+entries = [
+  { label = "Select Amp", type = "AMP_CHANNEL", position = "AMP_CHANNEL_POSITION", group = "rp355_amp_select_group" },
+]
+
+[slots.rp355_amp_effect_A]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp355_amp_group_A" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp355_amp_cab_group" },
+]
+
+[slots.rp355_amp_effect_B]
+entries = [
+  { on_off = "AMP_ON_OFF", type = "AMP_TYPE", position = "AMP_B_POSITION", group = "rp355_amp_group_B" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_B_POSITION", group = "rp355_amp_cab_group" },
+]
+
+[slots.rp500_amp_effect]
+entries = [
+  { label = "Amp/Cab Bypass", on_off = "AMP_BYPASS_ON_OFF", position = "AMP_BYPASS_POSITION" },
+  { type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp500_amp_group" },
+  { label = "Cabinet", type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp500_amp_cab_group" },
+]
+
+[slots.rp1000_amp_effect]
+entries = [
+  { label = "Amp Loop", on_off = "AMP_LOOP_ON_OFF", position = "AMP_LOOP_POSITION" },
+  { label = "Amp/Cab Bypass", on_off = "AMP_BYPASS_ON_OFF", position = "AMP_BYPASS_POSITION" },
+  { type = "AMP_TYPE", position = "AMP_A_POSITION", group = "rp1000_amp_group" },
+  { type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "rp1000_amp_cab_group" },
+]
+
+[slots.gnx3k_channel_1_effect]
+entries = [
+  { label = "EQ Enable", on_off = "AMP_EQ_ON_OFF", type = "AMP_TYPE", position = "AMP_A_POSITION", group = "gnx3k_amp_group" },
+  { type = "AMP_CAB_TYPE", position = "AMP_CAB_POSITION", group = "gnx3k_amp_cab_group" },
+  { group = "gnx3k_ch1_cab_tuning_group" },
+  { group = "gnx3k_ch1_amp_eq_group" },
+]
+
+[slots.gnx3k_channel_2_effect]
+entries = [
+  { label = "EQ Enable", on_off = "AMP_EQ_ON_OFF", type = "AMP_TYPE", position = "AMP_B_POSITION", group = "gnx3k_amp_group" },
+  { type = "AMP_CAB_TYPE", position = "AMP_CAB_B_POSITION", group = "gnx3k_amp_cab_group" },
+  { group = "gnx3k_ch2_cab_tuning_group" },
+  { group = "gnx3k_ch2_amp_eq_group" },
+]
+
+[slots.rp250_eq_effect]
+entries = [
+  { on_off = "EQ_ENABLE", type = "EQ_TYPE", position = "EQ_A_POSITION", group = "rp250_eq_group" },
+]
+
+[slots.rp355_eq_effect_A]
+entries = [
+  { on_off = "EQ_ENABLE", type = "EQ_TYPE", position = "EQ_A_POSITION", group = "rp355_eq_group_A" },
+]
+
+[slots.rp355_eq_effect_B]
+entries = [
+  { on_off = "EQ_ENABLE", type = "EQ_TYPE", position = "EQ_B_POSITION", group = "rp355_eq_group_B" },
+]
+
+[slots.rp500_eq_effect]
+entries = [
+  { label = "Enable Equalizer", on_off = "EQ_ENABLE", position = "EQ_A_POSITION", group = "rp500_eq_group" },
+]
+
+[slots.global_effect]
+entries = [
+  { type = 0, position = "GLOBAL_POSITION", group = "global_group" },
+]
+
+[slots.pickup_misc_effect]
+entries = [
+  { on_off = "PICKUP_ON_OFF", type = "PICKUP_TYPE", position = "PICKUP_POSITION", group = "pickup_group" },
+  { type = "PRESET_LEVEL", position = "PRESET_POSITION", group = "misc_group" },
+  { type = "PRESET_LEVEL", position = "PRESET_POSITION", group = "pre_fx_group" },
+  { type = "PRESET_LEVEL", position = "PRESET_POSITION", group = "post_fx_group" },
+]
+
+[slots.pickup_effect]
+entries = [
+  { on_off = "PICKUP_ON_OFF", type = "PICKUP_TYPE", position = "PICKUP_POSITION", group = "pickup_group" },
+]
+
+[slots.gnx3k_amp_channel_effect]
+entries = [
+  { group = "gnx3k_amp_channel_group" },
+]
+
+[slots.tone_lib_effect_a]
+entries = [
+  { type = "TONE_LIB_TYPE", position = "LIB_POSITION_A", group = "tone_lib_group" },
+  { type = "FX_LIB_TYPE", position = "LIB_POSITION_A", group = "effects_lib_group" },
+  { type = "FX_LIB_LEVEL", position = "LIB_POSITION_A", group = "tone_lib_level_a_group" },
+]
+
+[slots.tone_lib_effect_b]
+entries = [
+  { type = "TONE_LIB_TYPE", position = "LIB_POSITION_B", group = "tone_lib_group" },
+  { type = "FX_LIB_TYPE", position = "LIB_POSITION_B", group = "effects_lib_group" },
+  { type = "FX_LIB_LEVEL", position = "LIB_POSITION_B", group = "tone_lib_level_b_group" },
+]
+
+[lists.rp150_effects]
+entries = [
+  { label = "Pickup", slots = "pickup_misc_effect" },
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Compressor", slots = "rp250_comp_effect" },
+  { label = "Distortion", slots = "rp150_dist_effect" },
+  { label = "Amplifier", slots = "rp150_amp_effect" },
+  { label = "Equalizer", slots = "rp250_eq_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp150_chorusfx_effect" },
+  { label = "Delay", slots = "rp250_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+]
+
+[lists.rp155_effects]
+entries = [
+  { label = "Pickup", slots = "pickup_misc_effect" },
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Compressor", slots = "rp250_comp_effect" },
+  { label = "Distortion", slots = "rp155_dist_effect" },
+  { label = "Amplifier", slots = "rp155_amp_effect" },
+  { label = "Equalizer", slots = "rp250_eq_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp150_chorusfx_effect" },
+  { label = "Delay", slots = "rp250_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+]
+
+[lists.rp250_effects]
+entries = [
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Amplifier", slots = "rp250_amp_effect" },
+  { label = "Equalizer", slots = "rp250_eq_effect" },
+  { label = "Compressor", slots = "rp250_comp_effect" },
+  { label = "Distortion", slots = "rp250_dist_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp250_chorusfx_effect" },
+  { label = "Delay", slots = "rp250_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+  { label = "Pickup/Misc", slots = "pickup_misc_effect" },
+  { label = "Expression Pedal", slots = "expression_pedal_assign_effect" },
+]
+
+[lists.rp255_effects]
+entries = [
+  { label = "Tone Library", slots = "tone_lib_effect_b" },
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Amplifier", slots = "rp255_amp_effect" },
+  { label = "Equalizer", slots = "rp250_eq_effect" },
+  { label = "Compressor", slots = "rp250_comp_effect" },
+  { label = "Distortion", slots = "rp250_dist_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp255_chorusfx_effect" },
+  { label = "Delay", slots = "rp250_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+  { label = "Pickup/Misc", slots = "pickup_misc_effect" },
+  { label = "Expression Pedal", slots = "expression_pedal_assign_effect" },
+]
+
+[lists.rp355_effects]
+entries = [
+  { label = "Pickup/Misc", slots = "pickup_misc_effect" },
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Compressor", slots = "rp355_comp_effect" },
+  { label = "Distortion", slots = "rp355_dist_effect" },
+  { label = "Select Amp", slots = "rp355_select_amp_effect" },
+  { label = "Amplifier A", slots = "rp355_amp_effect_A" },
+  { label = "Equalizer A", slots = "rp355_eq_effect_A" },
+  { label = "Amplifier B", slots = "rp355_amp_effect_B" },
+  { label = "Equalizer B", slots = "rp355_eq_effect_B" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp355_chorusfx_effect" },
+  { label = "Delay", slots = "rp355_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+  { label = "Pedal1 Assign", slots = "expression_pedal_assign_effect" },
+  { label = "LFO1", slots = "rp355_lfo1_effect" },
+  { label = "LFO2", slots = "rp355_lfo2_effect" },
+  { label = "Global Settings", slots = "global_effect" },
+  { label = "Tone Library", slots = "tone_lib_effect_a" },
+]
+
+[lists.rp500_effects]
+entries = [
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Amplifier", slots = "rp500_amp_effect" },
+  { label = "Equalizer", slots = "rp500_eq_effect" },
+  { label = "Compressor", slots = "rp500_comp_effect" },
+  { label = "Distortion", slots = "rp500_dist_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp500_chorusfx_effect" },
+  { label = "Delay", slots = "rp500_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+  { label = "Expression Pedal", slots = "expression_pedal_assign_effect" },
+]
+
+[lists.rp1000_effects]
+entries = [
+  { label = "Wah", slots = "wah_effect" },
+  { label = "Amplifier", slots = "rp1000_amp_effect" },
+  { label = "Equalizer", slots = "rp500_eq_effect" },
+  { label = "Compressor", slots = "rp500_comp_effect" },
+  { label = "Distortion", slots = "rp1000_dist_effect" },
+  { label = "Noisegate", slots = "noisegate_effect" },
+  { label = "Chorus/FX", slots = "rp1000_chorusfx_effect" },
+  { label = "Delay", slots = "rp1000_delay_effect" },
+  { label = "Reverb", slots = "reverb_effect" },
+  { label = "Expression Pedal", slots = "expression_pedal_assign_effect" },
+]
+
+[lists.gnx4_effects]
+entries = [
+  { label = "Pickup", slots = "pickup_effect" },
+  { label = "Wah", slots = "gnx3k_wah_effect" },
+  { label = "Compressor", slots = "gnx_comp_effect" },
+  { label = "Whammy/IPS", slots = "gnx3k_whammy_effect" },
+  { label = "Stompbox", slots = "gnx4_dist_effect" },
+  { label = "Noisegate", slots = "gnx3k_noisegate_effect" },
+  { label = "Chorus/Mod", slots = "gnx4_chorusfx_effect" },
+  { label = "Delay", slots = "gnx3k_delay_effect" },
+  { label = "Reverb", slots = "gnx3k_reverb_effect" },
+]
+
+[lists.gnx3000_effects]
+entries = [
+  { label = "Pickup", slots = "pickup_effect" },
+  { label = "Wah", slots = "gnx3k_wah_effect" },
+  { label = "Whammy/IPS", slots = "gnx3k_whammy_effect" },
+  { label = "Preset Level", slots = "gnx3k_preset_effect" },
+  { label = "Compressor", slots = "gnx_comp_effect" },
+  { label = "Stompbox", slots = "gnx3k_dist_effect" },
+  { label = "Noisegate", slots = "gnx3k_noisegate_effect" },
+  { label = "Chorus/Mod", slots = "gnx3k_chorusfx_effect" },
+  { label = "Delay", slots = "gnx3k_delay_effect" },
+  { label = "Reverb", slots = "gnx3k_reverb_effect" },
+]
+
+[lists.gnx3000_genetx]
+entries = [
+  { label = "Channel 1", slots = "gnx3k_channel_1_effect" },
+  { label = "Channel 2", slots = "gnx3k_channel_2_effect" },
+  { label = "Amp Channel", slots = "gnx3k_amp_channel_effect" },
+]
+
+[pages.rp150_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp150_effects" },
+]
+
+[pages.rp155_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp155_effects" },
+]
+
+[pages.rp250_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp250_effects" },
+]
+
+[pages.rp255_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp255_effects" },
+]
+
+[pages.rp355_pages]
+entries = [
+  { name = "Effects", rows = 3, lists = "rp355_effects" },
+]
+
+[pages.rp500_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp500_effects" },
+]
+
+[pages.rp1000_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "rp1000_effects" },
+]
+
+[pages.gnx4_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "gnx4_effects" },
+]
+
+[pages.gnx3000_pages]
+entries = [
+  { name = "Effects", rows = 2, lists = "gnx3000_effects" },
+  { name = "Amp/GeNetX", rows = 1, lists = "gnx3000_genetx" },
+]
+
+[banks.rp_banks]
+entries = [
+  { name = "User Presets", bank = "PRESETS_USER" },
+  { name = "System Presets", bank = "PRESETS_SYSTEM" },
+]
+
+[banks.gnx4_banks]
+entries = [
+  { name = "Factory", bank = "PRESETS_SYSTEM" },
+  { name = "User Presets", bank = "PRESETS_USER" },
+  { name = "Flash Card", bank = "PRESETS_MEDIA_CARD" },
+]
+
+[banks.gnx3k_banks]
+entries = [
+  { name = "User Presets", bank = "PRESETS_USER" },
+  { name = "Factory 1", bank = "PRESETS_SYSTEM" },
+  { name = "Factory 2", bank = "PRESETS_FACTORY2" },
+]
+
+[devices.rp150]
+name = "DigiTech RP150"
+family_id = 94
+product_id = 1
+pages = "rp150_pages"
+banks = "rp_banks"
+
+[devices.rp155]
+name = "DigiTech RP155"
+family_id = 94
+product_id = 7
+pages = "rp155_pages"
+banks = "rp_banks"
+
+[devices.rp250]
+name = "DigiTech RP250"
+family_id = 94
+product_id = 2
+pages = "rp250_pages"
+banks = "rp_banks"
+
+[devices.rp255]
+name = "DigiTech RP255"
+family_id = 94
+product_id = 8
+pages = "rp255_pages"
+banks = "rp_banks"
+
+[devices.rp355]
+name = "DigiTech RP355"
+family_id = 94
+product_id = 9
+pages = "rp355_pages"
+banks = "rp_banks"
+
+[devices.rp500]
+name = "DigiTech RP500"
+family_id = 94
+product_id = 5
+pages = "rp500_pages"
+banks = "rp_banks"
+
+[devices.rp1000]
+name = "DigiTech RP1000"
+family_id = 94
+product_id = 6
+pages = "rp1000_pages"
+banks = "rp_banks"
+
+[devices.gnx4]
+name = "DigiTech GNX4"
+family_id = 92
+product_id = 3
+pages = "gnx4_pages"
+banks = "gnx4_banks"
+
+[devices.gnx3000]
+name = "DigiTech GNX3000"
+family_id = 92
+product_id = 4
+pages = "gnx3000_pages"
+banks = "gnx3k_banks"

@@ -1,0 +1,12 @@
+*.[om]
+*.rp355p
+cscope.*
+tags
+old/gdigi
+*.orig
+*.swp
+old/images/gdigi_icon.h
+core
+/target
+**/*.rs.bk
+__pycache__/

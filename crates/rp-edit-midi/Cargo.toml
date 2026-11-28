@@ -1,0 +1,16 @@
+[package]
+name = "rp-edit-midi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "MIDI transport and device service for DigiTech RP processors"
+
+[dependencies]
+rp-edit-proto.workspace = true
+midir.workspace = true
+thiserror.workspace = true
+log.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+alsa = "0.9"

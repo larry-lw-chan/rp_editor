@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rp-edit-proto",
+    "crates/rp-edit-model",
+    "crates/rp-edit-midi",
+    "crates/rp-edit-app",
+    "crates/rp-edit-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "GPL-3.0-or-later"
+authors = ["Digitech Editor contributors"]
+description = "Cross-platform editor for DigiTech RP guitar processors"
+
+[workspace.dependencies]
+rp-edit-proto = { path = "crates/rp-edit-proto" }
+rp-edit-model = { path = "crates/rp-edit-model" }
+rp-edit-midi = { path = "crates/rp-edit-midi" }
+
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+quick-xml = "0.37"
+midir = "0.10"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"

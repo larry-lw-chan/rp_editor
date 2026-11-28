@@ -1,0 +1,460 @@
+# Parameter value ranges and display formatting
+
+[values.values_1_2_warp]
+min = 0.0
+max = 2.0
+display = "plain"
+labels = ["1", "2", "Warped"]
+
+[values.values_a_b]
+min = 0.0
+max = 2.0
+display = "plain"
+
+[values.values_0_to_99]
+min = 0.0
+max = 99.0
+display = "plain"
+
+[values.values_0_to_255]
+min = 0.0
+max = 255.0
+display = "plain"
+
+[values.values_0_to_29]
+min = 0.0
+max = 29.0
+display = "plain"
+
+[values.values_1_to_4]
+min = 0.0
+max = 3.0
+display = "plain"
+offset = 1
+
+[values.values_warp_0_to_98]
+min = 0.0
+max = 98.0
+display = "plain"
+offset = 1
+
+[values.values_0_to_1]
+min = 0.0
+max = 1.0
+display = "plain"
+
+[values.values_0_to_9]
+min = 0.0
+max = 9.0
+display = "plain"
+
+[values.values_0_to_49]
+min = 0.0
+max = 49.0
+display = "plain"
+
+[values.values_0_to_15]
+min = 0.0
+max = 15.0
+display = "plain"
+
+[values.values_0_to_20]
+min = 0.0
+max = 20.0
+display = "plain"
+
+[values.values_m12_to_12_semitones]
+min = 0.0
+max = 48.0
+display = "plain"
+
+[values.values_m24_to_24_step2]
+min = 0.0
+max = 24.0
+display = "plain"
+offset = -12
+step = 2
+
+[values.values_m24_to_24]
+min = 0.0
+max = 48.0
+display = "plain"
+offset = -24
+
+[values.values_m12_to_24]
+min = 0.0
+max = 36.0
+display = "plain"
+offset = -12
+
+[values.values_comp_ratio]
+min = 0.0
+max = 12.0
+display = "plain"
+labels = ["1.2:1", "1.5:1", "1.8:1", "2.0:1", "2.5:1", "3:1", "4:1", "5:1", "8:1", "10:1", "20:1", "Inf:1"]
+
+[values.values_fast_medium_slow]
+min = 0.0
+max = 2.0
+display = "plain"
+labels = ["Fast", "Medium", "Slow"]
+
+[values.values_eq_db]
+min = 0.0
+max = 24.0
+display = "plain"
+offset = -12
+suffix = "dB"
+
+[values.values_db_boost]
+min = 0.0
+max = 24.0
+display = "plain"
+suffix = "dB"
+
+[values.values_eq_bass_hz]
+min = 0.0
+max = 250.0
+display = "plain"
+offset = 50
+suffix = "hz"
+
+[values.values_eq_mid_hz]
+min = 0.0
+max = 4700.0
+display = "plain"
+offset = 300
+
+[values.values_eq_treb_hz]
+min = 0.0
+max = 7500.0
+display = "plain"
+offset = 500
+
+[values.values_eq_bandwidth]
+min = 0.0
+max = 2.0
+display = "plain"
+labels = ["Wide", "Medium", "Narrow"]
+
+[values.values_eq_low_freq]
+min = 0.0
+max = 37.0
+display = "plain"
+labels = ["60Hz", "63Hz", "67Hz", "71Hz", "75Hz", "80Hz", "85Hz", "90Hz", "95Hz", "100Hz", "106Hz", "112Hz", "118Hz", "125Hz", "132Hz", "140Hz", "150Hz", "160Hz", "170Hz", "180Hz", "190Hz", "200Hz", "212Hz", "224Hz", "236Hz", "250Hz", "265Hz", "280Hz", "300Hz", "315Hz", "335Hz", "355Hz", "375Hz", "400Hz", "425Hz", "450Hz", "475Hz", "500Hz"]
+
+[values.values_eq_mid_freq]
+min = 0.0
+max = 45.0
+display = "plain"
+labels = ["300Hz", "315Hz", "335Hz", "355Hz", "375Hz", "400Hz", "425Hz", "450Hz", "475Hz", "500Hz", "530Hz", "560Hz", "600Hz", "630Hz", "670Hz", "710Hz", "750Hz", "800Hz", "850Hz", "900Hz", "950Hz", "1kHz", "1.06kHz", "1.12kHz", "1.18kHz", "1.25kHz", "1.32kHz", "1.4kHz", "1.5kHz", "1.6kHz", "1.7kHz", "1.8kHz", "1.9kHz", "2kHz", "2.12kHz", "2.24kHz", "2.36kHz", "2.5kHz", "2.65kHz", "2.8kHz", "3kHz", "3.15kHz", "3.35kHz", "3.55kHz", "3.75kHz", "4kHz"]
+
+[values.values_eq_high_freq]
+min = 0.0
+max = 24.0
+display = "plain"
+labels = ["2kHz", "2.12kHz", "2.24kHz", "2.36kHz", "2.5kHz", "2.65kHz", "2.8kHz", "3kHz", "3.15kHz", "3.35kHz", "3.55kHz", "3.75kHz", "4kHz", "4.25kHz", "4.5kHz", "4.75kHz", "5kHz", "5.3kHz", "5.6kHz", "6kHz", "6.3kHz", "6.7kHz", "7.1kHz", "7.5kHz", "8kHz"]
+
+[values.values_200hz_to_1_5khz]
+min = 0.0
+max = 130.0
+display = "plain"
+
+[values.values_waveform]
+min = 0.0
+max = 2.0
+display = "plain"
+labels = ["Tri", "Sine", "Square"]
+
+[values.values_balance]
+min = 0.0
+max = 198.0
+display = "plain"
+
+[values.values_synth_talk_release]
+min = 0.0
+max = 100.0
+display = "plain"
+
+[values.values_whammy_amount]
+min = 0.0
+max = 15.0
+display = "plain"
+labels = ["OctUp", "2OctUp", "2ndDn", "Rv2nd", "4thDn", "OctDn", "2OctDn", "DivBmb", "M3>Ma3", "2ndMa3", "3rd4th", "4th5th", "5thOct", "HOctUp", "HOctDn", "OctU>D"]
+
+[values.values_ips_shift]
+min = 0.0
+max = 13.0
+display = "plain"
+labels = ["Oct Dn", "7th Dn", "6th Dn", "5th Dn", "4th Dn", "3rd Dn", "2nd Dn", "2nd Up", "3rd Up", "4th Up", "5th Up", "6th Up", "7th Up", "Oct Up"]
+
+[values.values_ips_key]
+min = 0.0
+max = 11.0
+display = "plain"
+labels = ["E", "F", "Gb", "G", "Ab", "A", "Bb", "B", "C", "Db", "D", "Eb"]
+
+[values.values_ips_scale]
+min = 0.0
+max = 5.0
+display = "plain"
+labels = ["Major", "Minor", "Dorian", "Mixolydian", "Lydian", "HMinor"]
+
+[values.values_predelay_time]
+min = 0.0
+max = 19.0
+display = "plain"
+offset = 1
+suffix = "ms"
+
+[values.values_delay_time_extra]
+min = 99.0
+max = 139.0
+display = "plain"
+offset = -89
+step = 0.1
+suffix = "sec"
+
+[values.values_delay_time]
+min = 0.0
+max = 98.0
+display = "plain"
+offset = 1
+step = 10
+suffix = "ms"
+extra = "values_delay_time_extra"
+
+[values.values_delay_time_110_870]
+min = 0.0
+max = 760.0
+display = "plain"
+offset = 110
+suffix = "ms"
+
+[values.values_delay_time_0_2000]
+min = 0.0
+max = 2000.0
+display = "plain"
+
+[values.values_delay_time_0_4650]
+min = 0.0
+max = 4650.0
+display = "plain"
+
+[values.values_delay_time_0_4990]
+min = 0.0
+max = 4990.0
+display = "plain"
+
+[values.values_delay_time_0_5000]
+min = 0.0
+max = 5000.0
+display = "plain"
+
+[values.values_delay_repeats_extra]
+min = 100.0
+max = 100.0
+display = "plain"
+labels = ["RHold"]
+
+[values.values_delay_repeats]
+min = 0.0
+max = 99.0
+display = "plain"
+extra = "values_delay_repeats_extra"
+
+[values.values_delay_thresh]
+min = 0.0
+max = 100.0
+display = "plain"
+
+[values.values_delay_repeat_rate_24_310]
+min = 0.0
+max = 286.0
+display = "plain"
+offset = 24
+suffix = "ms"
+
+[values.values_delay_spread_0_49]
+min = 0.0
+max = 49.0
+display = "plain"
+
+[values.values_delay_mult]
+min = 2176.0
+max = 2180.0
+display = "plain"
+labels = ["Half", "Quarter", "Dot Eighth", "Eighth", "3 Quarter"]
+
+[values.values_on_off]
+min = 0.0
+max = 1.0
+display = "plain"
+labels = ["Off", "On"]
+
+[values.values_posid]
+min = 0.0
+max = 0.0
+display = "plain"
+
+[values.values_odd_even]
+min = 0.0
+max = 1.0
+display = "plain"
+labels = ["Odd", "Even"]
+
+[values.values_chorus_vibrato]
+min = 0.0
+max = 1.0
+display = "plain"
+labels = ["Chorus", "Vibrato"]
+
+[values.values_hp_lp]
+min = 0.0
+max = 1.0
+display = "plain"
+labels = ["HP", "LP"]
+
+[values.values_loose_tight]
+min = 0.0
+max = 1.0
+display = "plain"
+labels = ["Loose", "Tight"]
+
+[values.values_pickup_type]
+min = 65.0
+max = 66.0
+display = "plain"
+labels = ["SC>HB", "HB>SC"]
+
+[values.values_comp_type]
+min = 195.0
+max = 197.0
+display = "plain"
+
+[values.values_dist_type]
+min = 1280.0
+max = 1302.0
+display = "plain"
+
+[values.values_amp_type]
+min = 307.0
+max = 351.0
+display = "plain"
+
+[values.values_cab_type]
+min = 570.0
+max = 627.0
+display = "plain"
+
+[values.values_gate_type]
+min = 768.0
+max = 769.0
+display = "plain"
+
+[values.values_mod_type]
+min = 862.0
+max = 1347.0
+display = "plain"
+
+[values.values_pre_post]
+min = 1543.0
+max = 1544.0
+display = "plain"
+
+[values.values_delay_type]
+min = 1027.0
+max = 1066.0
+display = "plain"
+
+[values.values_reverb_type]
+min = 1107.0
+max = 1151.0
+display = "plain"
+
+[values.values_wah_type]
+min = 129.0
+max = 134.0
+display = "plain"
+
+[values.values_exp_assign]
+min = 0.0
+max = 2147483647.0
+display = "plain"
+
+[values.values_vswitch_pedal_assign]
+min = 0.0
+max = 2147483647.0
+display = "plain"
+
+[values.values_vswitch_assign]
+min = 0.0
+max = 2147483647.0
+display = "plain"
+
+[values.values_vswitch_type]
+min = 0.0
+max = 1.0
+display = "plain"
+
+[values.values_lfo_assign]
+min = 0.0
+max = 2147483647.0
+display = "plain"
+
+[values.values_lfo_none]
+min = 0.0
+max = 0.0
+display = "plain"
+
+[values.values_lfo_speed_extra]
+min = 95.0
+max = 185.0
+display = "plain"
+offset = -85
+step = 0.1
+decimal = 1
+suffix = "Hz"
+
+[values.values_lfo_speed]
+min = 0.0
+max = 94.0
+display = "plain"
+offset = 5
+step = 0.01
+decimal = 2
+suffix = "Hz"
+extra = "values_lfo_speed_extra"
+
+[values.values_eq_type]
+min = 1472.0
+max = 1475.0
+display = "plain"
+
+[values.values_lfo_waveform]
+min = 0.0
+max = 3.0
+display = "plain"
+
+[values.values_tone_lib_type]
+min = 1792.0
+max = 1822.0
+display = "plain"
+
+[values.values_fx_lib_type]
+min = 1856.0
+max = 1866.0
+display = "plain"
+
+[values.values_1_to_10_step_0p1]
+min = 0.0
+max = 90.0
+display = "plain"
+offset = 10
+step = 0.1
+decimal = 1
+
+[values.values_rp_mix]
+min = 0.0
+max = 100.0
+display = "plain"
